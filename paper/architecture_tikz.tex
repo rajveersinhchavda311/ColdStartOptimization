@@ -1,0 +1,119 @@
+% ======================================================================
+% Fig. 1 — System architecture (TikZ / Overleaf)
+% Standalone: compile as-is. To embed, move \usetikzlibrary to your
+% preamble and wrap the tikzpicture in figure*.
+%
+% Layout principle: every stage title and every edge label is placed at
+% an explicit, hand-chosen coordinate in an empty zone. Base-forecaster
+% arrows enter the two columns from the OUTER margins so the column tops
+% stay clear. Bottom "corridors" carry the provisioned/actual-demand
+% wires without crossing any box.
+% ======================================================================
+\documentclass[border=12pt]{standalone}
+\usepackage{tikz}
+\usepackage{amsmath}
+\usetikzlibrary{arrows.meta,backgrounds,fit}
+
+\begin{document}
+\begin{tikzpicture}[
+  font=\small,
+  >={Stealth[length=2.2mm,width=1.8mm]},
+  box/.style={rounded corners=2pt,draw,line width=0.6pt,align=center,inner sep=3pt},
+  data/.style={box,fill=blue!6,draw=blue!55!black,text width=30mm,minimum height=13mm},
+  s1b/.style={box,fill=green!8,draw=green!45!black},
+  s2/.style={box,fill=orange!10,draw=orange!70!black,text width=40mm,minimum height=12mm},
+  s3/.style={box,fill=red!6,draw=red!55!black,text width=40mm,minimum height=12mm},
+  ev/.style={box,fill=violet!8,draw=violet!60!black,minimum height=14mm},
+  sflow/.style={->,line width=0.8pt,draw=black!82},
+  dflow/.style={->,line width=0.8pt,draw=orange!75!black,dashed},
+  elbl/.style={font=\scriptsize,fill=white,inner sep=1pt},
+  glbl/.style={font=\bfseries\footnotesize,anchor=south west}
+]
+
+% ===================== STAGE 0 : DATA PIPELINE =====================
+\node[data] (d0) at (0.5,19.6)  {\textbf{Raw traces}\\[1pt]Azure 2019, Huawei 2025\\{\scriptsize(per-function invocations)}};
+\node[data] (d1) at (5.0,19.6)  {\textbf{Aggregate}\\[1pt]per-minute demand\\$d(t)=$ invoc./min};
+\node[data] (d2) at (9.6,19.6)  {\textbf{Lag features}\\[1pt]$\text{lag}_1\dots\text{lag}_{10}+\text{lag}_{1440}$\\{\scriptsize burn-in: drop first 1440}};
+\node[data] (d3) at (14.1,19.6) {\textbf{Split 60/20/20}\\[1pt]chronological\\train $\mid$ val $\mid$ test};
+\draw[sflow] (d0)--(d1); \draw[sflow] (d1)--(d2); \draw[sflow] (d2)--(d3);
+
+% ===================== STAGE 1 : BASE FORECASTER =====================
+\node[s1b,text width=130mm,minimum height=13mm] (base) at (7.5,16.0)
+  {\textbf{Fit base forecaster on train}\;\;(val: early stopping)\\[2pt]
+   Reactive \quad Forecast-Only \quad Seasonal-Naive \quad Linear-Seasonal \quad TCN\\
+   {\scriptsize Static-P90 evaluated as a constant baseline (not wrapped)}};
+
+% ===================== STAGE 2 : CALIBRATION (left column) =====================
+\node[s2] (c1) at (2.6,12.6) {\textbf{Training residuals}\\$\varepsilon=d_{\text{train}}-\hat d_{\text{base}}$};
+\node[s2] (c2) at (2.6,10.2) {$\sigma_{\text{train}}=\mathrm{std}(\varepsilon)$\\ standardize $z=\varepsilon/\sigma_{\text{train}}$};
+\node[s2] (c3) at (2.6,7.8)  {\textbf{Peaks-Over-Threshold}\\ $u=P_{90}(z)$};
+\node[s2] (c4) at (2.6,5.4)  {\textbf{Fit GPD} (MLE)\\ shape $\xi$,\; scale $\beta$};
+\node[s2] (c5) at (2.6,3.0)  {$\mathrm{CVaR}_z$\; at\; $\alpha=0.99$};
+\draw[sflow] (c1)--(c2); \draw[sflow] (c2)--(c3); \draw[sflow] (c3)--(c4); \draw[sflow] (c4)--(c5);
+
+% ===================== STAGE 3 : INFERENCE (right column) =====================
+\node[s3] (r1) at (12.4,12.6) {\textbf{Reconstruct residual} (leakage-free)\\ $\varepsilon(t{-}1)=\text{lag}_1(t)-\hat d_{\text{base}}(t{-}1)$};
+\node[s3] (r2) at (12.4,10.2) {\textbf{Rolling volatility}\\ $\sigma_t=\mathrm{std}(\text{last }W{=}30)$; warm-up $\sigma_{\text{train}}$};
+\node[s3] (r3) at (12.4,7.8)  {\textbf{Buffer}\\ $b(t)=\sigma_t\cdot\mathrm{CVaR}_z$};
+\node[s3] (r4) at (12.4,5.4)  {\textbf{Risk-aware prediction}\\ $\hat d_{\text{risk}}(t)=\hat d_{\text{base}}(t)+b(t)$};
+\node[s3] (r5) at (12.4,3.0)  {\textbf{Provisioned}\\ $p(t)=\lceil \hat d_{\text{risk}}(t)\rceil$};
+\draw[sflow] (r1)--(r2); \draw[sflow] (r2)--(r3); \draw[sflow] (r3)--(r4); \draw[sflow] (r4)--(r5);
+
+% ===================== STAGE 4 : SIMULATOR + EVALUATION =====================
+\node[ev,text width=60mm] (sim) at (3.6,0.2)
+  {\textbf{Simulator}\\ $\text{Cold}=\max(0,d-p)$;\; $\text{Idle}=\max(0,p-d)$\\ $\text{Cost}=10\cdot\text{Cold}+1\cdot\text{Idle}$};
+\node[ev,text width=62mm] (met) at (11.4,0.2)
+  {\textbf{Evaluation metrics}\\ Request SLA;\; Extreme SLA ($d>P_{99}$ train)\\ Total cost;\; Cold-start rate};
+\draw[sflow] (sim)--(met);
+
+% ===================== CROSS-STAGE ARROWS =====================
+% Split -> base (arrows land on the RIGHT half of the base box; labels sit above, to the right)
+\draw[sflow] (d3.south) to[out=-90,in=90] (9.2,16.65);
+\draw[dflow] (d3.south) to[out=-90,in=90] (11.6,16.65);
+\node[elbl] at (8.9,18.05) {train (fit) + val};
+\node[elbl] at (11.9,17.55) {test: lag features};
+
+% base -> Stage 2 (enters left column from the LEFT margin)
+\draw[sflow] (base.south west) -- (0.3,14.7) -- (0.3,12.6) -- (c1.west);
+\node[elbl] at (2.1,14.95) {train: $\hat d_{\text{base}}$};
+% base -> Stage 3 (enters right column from the RIGHT margin)
+\draw[dflow] (base.south east) -- (14.9,14.7) -- (14.9,12.6) -- (r1.east);
+\node[elbl] at (12.9,14.95) {test: $\hat d_{\text{base}}$};
+
+% Frozen-parameter handoffs S2 -> S3 (central gap)
+\draw[sflow] (c2.east) -- (r2.west);
+\node[elbl] at (7.5,10.55) {$\sigma_{\text{train}}$ (warm-up)};
+\draw[sflow] (c5.east) to[out=0,in=180] (r3.west);
+\node[elbl] at (7.5,5.75) {$\mathrm{CVaR}_z$ (frozen)};
+
+% provisioned -> simulator (upper corridor)
+\draw[sflow] (r5.south) -- (12.4,2.2) -- (4.2,2.2) -- (4.2,0.9);
+\node[elbl] at (8.0,2.45) {provisioned $p(t)$};
+% test actual demand -> simulator (right margin + lower corridor)
+\draw[dflow] (d3.east) -- (16.3,19.6) -- (16.3,1.6) -- (2.4,1.6) -- (2.4,0.9);
+\node[elbl] at (8.0,1.85) {test: actual demand $d(t)$};
+
+% ===================== GROUP BACKGROUNDS =====================
+\begin{scope}[on background layer]
+  \node[fit=(d0)(d3),draw=blue!45!black,dashed,rounded corners,fill=blue!2,inner sep=6pt] (g0){};
+  \node[fit=(base),draw=green!40!black,dashed,rounded corners,fill=green!2,inner sep=6pt] (g1){};
+  \node[fit=(c1)(c5),draw=orange!60!black,dashed,rounded corners,fill=orange!3,inner sep=7pt] (g2){};
+  \node[fit=(r1)(r5),draw=red!45!black,dashed,rounded corners,fill=red!2,inner sep=7pt] (g3){};
+  \node[fit=(sim)(met),draw=violet!50!black,dashed,rounded corners,fill=violet!2,inner sep=6pt] (g4){};
+\end{scope}
+
+% ===================== GROUP TITLES (each in an empty zone) =====================
+\node[glbl,blue!45!black]   at (-1.6,20.85) {STAGE 0 \;\textemdash\; DATA PIPELINE};
+\node[glbl,green!40!black]  at (0.4,17.15)  {STAGE 1 \;\textemdash\; BASE FORECASTER};
+\node[glbl,orange!65!black] at (0.6,13.8)   {STAGE 2 \;\textemdash\; CALIBRATION (offline, train)};
+\node[glbl,red!50!black,anchor=south east] at (13.9,13.8) {STAGE 3 \;\textemdash\; INFERENCE (online, test)};
+\node[glbl,violet!55!black,anchor=north] at (7.5,-0.85) {STAGE 4 \;\textemdash\; SIMULATOR \& EVALUATION};
+
+% ===================== LEGEND =====================
+\draw[sflow] (-1.4,-1.7)--(-0.5,-1.7);
+\node[anchor=west,font=\scriptsize] at (-0.4,-1.7) {solid: training / offline data $+$ frozen parameters};
+\draw[dflow] (7.9,-1.7)--(8.8,-1.7);
+\node[anchor=west,font=\scriptsize] at (8.9,-1.7) {dashed: test / online data flow};
+
+\end{tikzpicture}
+\end{document}
