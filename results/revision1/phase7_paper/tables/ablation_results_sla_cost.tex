@@ -1,0 +1,26 @@
+\begin{table*}[!htbp]
+\caption{$2\times2$ ABLATION (TCN; $\alpha=0.99$): MULTIPLIER FAMILY $\times$ VOLATILITY TYPE}
+\label{tab:ablation_results_sla_cost}
+\centering
+\renewcommand{\arraystretch}{1.15}
+\small
+\begin{tabular}{|l|c|c|c|c|c|c|c|c|c|c|c|c|c|c|}
+\hline
+& & & \multicolumn{6}{c|}{\textbf{Azure}} & \multicolumn{6}{c|}{\textbf{Huawei Combined}} \\ \hline \textbf{Cond.} & $\sigma$ & \textbf{Mult.} & $K$ & Req.\ SLA & Ext.\ P99 & Ext.\ P95 & Cost & CS rate & $K$ & Req.\ SLA & Ext.\ P99 & Ext.\ P95 & Cost & CS rate \\
+\hline
+C0 & -- & none & 0.00 & 0.98590 & 0.9436 & 0.9515 & 371.4M & 0.4971 & 0.00 & 0.90940 & 0.5895 & 0.7662 & 2.469M & 0.4375 \\
+\hline
+C1 & static & Gaussian & 2.67 & 0.99922 & 0.9865 & 0.9928 & 239.1M & 0.0243 & 2.67 & 0.98197 & 0.7446 & 0.8847 & 2.019M & 0.0253 \\
+\hline
+C2 & dynamic & Gaussian & 2.67 & 0.99884 & 0.9833 & 0.9903 & 235.8M & 0.0291 & 2.67 & 0.98915 & 0.8562 & 0.9358 & 1.928M & 0.0240 \\
+\hline
+C3 & static & EVT & 4.29 & 0.99990 & 0.9977 & 0.9991 & 358.3M & 0.0040 & 5.46 & 0.99103 & 0.8417 & 0.9404 & 3.387M & 0.0080 \\
+\hline
+C4 (orig.)$^\dagger$ & dynamic & EVT & 4.29 & 0.99970 & 0.9944 & 0.9973 & 342.4M & 0.0115 & 5.46 & 0.99592 & 0.9339 & 0.9731 & 3.472M & 0.0042 \\
+\hline
+\textbf{C4 (fixed)} & dynamic & EVT & 6.21 & 0.99996 & 0.9997 & 0.9997 & 487.1M & 0.0029 & 6.01 & 0.99635 & 0.9401 & 0.9759 & 3.798M & 0.0036 \\
+\hline
+\end{tabular}
+\par\smallskip
+\parbox{\linewidth}{\footnotesize $^\dagger$Original calibration (GPD on $\varepsilon/\sigma_{\mathrm{train}}$). C1/C3 use $\sigma_{\mathrm{train}}$, C2/C4 the rolling $\sigma_t$ ($W=30$). Reactive shows the same pattern (supplementary CSV).}
+\end{table*}

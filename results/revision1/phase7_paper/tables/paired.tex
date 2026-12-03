@@ -1,0 +1,20 @@
+\begin{table*}[!htbp]
+\caption{PAIRED DIFFERENCES, RISKAWARE(TCN) FIXED (C4) MINUS COMPARATOR, WITH 95\% MOVING-BLOCK BOOTSTRAP CI (BLOCK 60, SAME RESAMPLES FOR BOTH CONDITIONS). $^*$: CI EXCLUDES 0.}
+\label{tab:paired}
+\centering
+\renewcommand{\arraystretch}{1.15}
+\small
+\begin{tabular}{|l|c|c|c|c|}
+\hline
+& \multicolumn{2}{c|}{\textbf{Azure}} & \multicolumn{2}{c|}{\textbf{Huawei Combined}} \\ \hline \textbf{Comparator} & $\Delta$ Ext.\ SLA (P99) & $\Delta$ Cost & $\Delta$ Ext.\ SLA (P99) & $\Delta$ Cost \\
+\hline
+No buffer (C0) & +0.0561 [+0.0448, +0.0792]$^*$ & +115.7M [+76.1, +153.7]$^*$ & +0.3506 [+0.2787, +0.4133]$^*$ & +1.33M [+1.06, +1.64]$^*$ \\
+\hline
+Dynamic Gaussian (C2) & +0.0164 [+0.0096, +0.0285]$^*$ & +251.3M [+242.5, +260.8]$^*$ & +0.0839 [+0.0609, +0.1046]$^*$ & +1.87M [+1.67, +2.12]$^*$ \\
+\hline
+Static EVT (C3) & +0.0021 [$-$0.0001, +0.0058] & +128.8M [+112.9, +147.4]$^*$ & +0.0984 [+0.0364, +0.1681]$^*$ & +0.41M [+0.06, +0.82]$^*$ \\
+\hline
+Original fit (C4 orig.) & +0.0053 [+0.0016, +0.0102]$^*$ & +144.7M [+139.1, +150.6]$^*$ & +0.0062 [+0.0037, +0.0087]$^*$ & +0.33M [+0.29, +0.37]$^*$ \\
+\hline
+\end{tabular}
+\end{table*}

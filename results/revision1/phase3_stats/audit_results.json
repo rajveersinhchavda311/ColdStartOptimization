@@ -1,0 +1,416 @@
+{
+  "passed": 82,
+  "total": 82,
+  "checks": [
+    {
+      "name": "A seed42 gate azure",
+      "ok": true,
+      "detail": "0.0"
+    },
+    {
+      "name": "A 10 seed files azure",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A seed42 gate huawei_combined",
+      "ok": true,
+      "detail": "0.0"
+    },
+    {
+      "name": "A 10 seed files huawei_combined",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B point azure/Forecast_Only/C0_no_buffer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B point azure/Forecast_Only/C1_static_gaussian",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B point azure/Forecast_Only/C2_dynamic_gaussian",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B point azure/Forecast_Only/C3_static_evt",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B point azure/Forecast_Only/C4_dynamic_evt_consistent",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B point azure/Forecast_Only/C4_v12_dynamic_evt",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B point azure/Linear_Seasonal/C0_no_buffer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B point azure/Linear_Seasonal/C1_static_gaussian",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B point azure/Linear_Seasonal/C2_dynamic_gaussian",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B point azure/Linear_Seasonal/C3_static_evt",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B point azure/Linear_Seasonal/C4_dynamic_evt_consistent",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B point azure/Linear_Seasonal/C4_v12_dynamic_evt",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B point azure/Reactive/C0_no_buffer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B point azure/Reactive/C1_static_gaussian",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B point azure/Reactive/C2_dynamic_gaussian",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B point azure/Reactive/C3_static_evt",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B point azure/Reactive/C4_dynamic_evt_consistent",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B point azure/Reactive/C4_v12_dynamic_evt",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B point azure/Seasonal_Naive/C0_no_buffer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B point azure/Seasonal_Naive/C1_static_gaussian",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B point azure/Seasonal_Naive/C2_dynamic_gaussian",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B point azure/Seasonal_Naive/C3_static_evt",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B point azure/Seasonal_Naive/C4_dynamic_evt_consistent",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B point azure/Seasonal_Naive/C4_v12_dynamic_evt",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B point azure/TCN/C0_no_buffer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B point azure/TCN/C1_static_gaussian",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B point azure/TCN/C2_dynamic_gaussian",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B point azure/TCN/C3_static_evt",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B point azure/TCN/C4_dynamic_evt_consistent",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B point azure/TCN/C4_v12_dynamic_evt",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B point huawei_combined/Forecast_Only/C0_no_buffer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B point huawei_combined/Forecast_Only/C1_static_gaussian",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B point huawei_combined/Forecast_Only/C2_dynamic_gaussian",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B point huawei_combined/Forecast_Only/C3_static_evt",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B point huawei_combined/Forecast_Only/C4_dynamic_evt_consistent",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B point huawei_combined/Forecast_Only/C4_v12_dynamic_evt",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B point huawei_combined/Linear_Seasonal/C0_no_buffer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B point huawei_combined/Linear_Seasonal/C1_static_gaussian",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B point huawei_combined/Linear_Seasonal/C2_dynamic_gaussian",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B point huawei_combined/Linear_Seasonal/C3_static_evt",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B point huawei_combined/Linear_Seasonal/C4_dynamic_evt_consistent",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B point huawei_combined/Linear_Seasonal/C4_v12_dynamic_evt",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B point huawei_combined/Reactive/C0_no_buffer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B point huawei_combined/Reactive/C1_static_gaussian",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B point huawei_combined/Reactive/C2_dynamic_gaussian",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B point huawei_combined/Reactive/C3_static_evt",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B point huawei_combined/Reactive/C4_dynamic_evt_consistent",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B point huawei_combined/Reactive/C4_v12_dynamic_evt",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B point huawei_combined/Seasonal_Naive/C0_no_buffer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B point huawei_combined/Seasonal_Naive/C1_static_gaussian",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B point huawei_combined/Seasonal_Naive/C2_dynamic_gaussian",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B point huawei_combined/Seasonal_Naive/C3_static_evt",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B point huawei_combined/Seasonal_Naive/C4_dynamic_evt_consistent",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B point huawei_combined/Seasonal_Naive/C4_v12_dynamic_evt",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B point huawei_combined/TCN/C0_no_buffer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B point huawei_combined/TCN/C1_static_gaussian",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B point huawei_combined/TCN/C2_dynamic_gaussian",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B point huawei_combined/TCN/C3_static_evt",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B point huawei_combined/TCN/C4_dynamic_evt_consistent",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B point huawei_combined/TCN/C4_v12_dynamic_evt",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B paired diff == point difference",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B lo <= hi",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C seed42 azure/C0_no_buffer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C seed42 azure/C1_static_gaussian",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C seed42 azure/C2_dynamic_gaussian",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C seed42 azure/C3_static_evt",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C seed42 azure/C4_dynamic_evt_consistent",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C seed42 azure/C4_v12_dynamic_evt",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C seed42 huawei_combined/C0_no_buffer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C seed42 huawei_combined/C1_static_gaussian",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C seed42 huawei_combined/C2_dynamic_gaussian",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C seed42 huawei_combined/C3_static_evt",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C seed42 huawei_combined/C4_dynamic_evt_consistent",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C seed42 huawei_combined/C4_v12_dynamic_evt",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C summary recomputed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D rows",
+      "ok": true,
+      "detail": "(720, 480, 120)"
+    },
+    {
+      "name": "D no NaN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D SLA range",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

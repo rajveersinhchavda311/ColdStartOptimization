@@ -1,0 +1,47 @@
+{
+  "Reactive": {
+    "sigma_train": 25.54913642180855,
+    "seconds": 0.0,
+    "sigma_rel": 0.0,
+    "xi_diff": 0.0,
+    "cvar_diff": 0.0,
+    "pass": true
+  },
+  "Forecast_Only": {
+    "sigma_train": 19.189387293577983,
+    "seconds": 0.0,
+    "sigma_rel": 0.0,
+    "xi_diff": 0.0,
+    "cvar_diff": 0.0,
+    "pass": true
+  },
+  "Seasonal_Naive": {
+    "sigma_train": 18.99302144300069,
+    "seconds": 0.0,
+    "sigma_rel": 0.0,
+    "xi_diff": 0.0,
+    "cvar_diff": 0.0,
+    "pass": true
+  },
+  "Linear_Seasonal": {
+    "sigma_train": 16.53367000632599,
+    "seconds": 0.0,
+    "sigma_rel": 0.0,
+    "xi_diff": 0.0,
+    "cvar_diff": 0.0,
+    "pass": true
+  },
+  "TCN": {
+    "sigma_train": 15.134234832377834,
+    "seconds": 89.2,
+    "sigma_rel": 0.0,
+    "xi_diff": 0.0,
+    "cvar_diff": 0.0,
+    "pass": true
+  },
+  "Static_P90": {
+    "sigma_train": 20.575481754906264,
+    "seconds": 0.0,
+    "pass": true
+  }
+}

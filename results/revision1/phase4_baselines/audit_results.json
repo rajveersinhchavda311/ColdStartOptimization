@@ -1,0 +1,436 @@
+{
+  "passed": 86,
+  "total": 86,
+  "checks": [
+    {
+      "name": "A region R1 gates",
+      "ok": true,
+      "detail": "{'Reactive': 0.0, 'Forecast_Only': 0.0, 'Seasonal_Naive': 0.0, 'Linear_Seasonal': 0.0, 'TCN': 0.0}"
+    },
+    {
+      "name": "A region R2 gates",
+      "ok": true,
+      "detail": "{'Reactive': 0.0, 'Forecast_Only': 0.0, 'Seasonal_Naive': 0.0, 'Linear_Seasonal': 0.0, 'TCN': 0.0}"
+    },
+    {
+      "name": "A region R3 gates",
+      "ok": true,
+      "detail": "{'Reactive': 0.0, 'Forecast_Only': 0.0, 'Seasonal_Naive': 0.0, 'Linear_Seasonal': 0.0, 'TCN': 0.0}"
+    },
+    {
+      "name": "A region R4 gates",
+      "ok": true,
+      "detail": "{'Reactive': 0.0, 'Forecast_Only': 0.0, 'Seasonal_Naive': 0.0, 'Linear_Seasonal': 0.0, 'TCN': 0.0}"
+    },
+    {
+      "name": "A region R5 gates",
+      "ok": true,
+      "detail": "{'Reactive': 0.0, 'Forecast_Only': 0.0, 'Seasonal_Naive': 0.0, 'Linear_Seasonal': 0.0, 'TCN': 0.0}"
+    },
+    {
+      "name": "A QTCN shim gate azure",
+      "ok": true,
+      "detail": "rel diff 0.00e+00"
+    },
+    {
+      "name": "A QTCN files azure",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A QTCN shim gate huawei_combined",
+      "ok": true,
+      "detail": "rel diff 0.00e+00"
+    },
+    {
+      "name": "A QTCN files huawei_combined",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B Static_P90 azure",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B EVT_C4 azure/Reactive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B monotone EVT_C4 azure/Reactive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B monotone SCP_abs azure/Reactive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B monotone SCP_norm azure/Reactive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B EVT_C4 azure/Forecast_Only",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B monotone EVT_C4 azure/Forecast_Only",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B monotone SCP_abs azure/Forecast_Only",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B monotone SCP_norm azure/Forecast_Only",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B EVT_C4 azure/Seasonal_Naive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B monotone EVT_C4 azure/Seasonal_Naive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B monotone SCP_abs azure/Seasonal_Naive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B monotone SCP_norm azure/Seasonal_Naive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B EVT_C4 azure/Linear_Seasonal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B monotone EVT_C4 azure/Linear_Seasonal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B monotone SCP_abs azure/Linear_Seasonal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B monotone SCP_norm azure/Linear_Seasonal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B EVT_C4 azure/TCN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B monotone EVT_C4 azure/TCN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B monotone SCP_abs azure/TCN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B monotone SCP_norm azure/TCN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B monotone CQR(QTCN0.99) azure/TCN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B Static_P90 huawei_combined",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B EVT_C4 huawei_combined/Reactive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B monotone EVT_C4 huawei_combined/Reactive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B monotone SCP_abs huawei_combined/Reactive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B monotone SCP_norm huawei_combined/Reactive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B EVT_C4 huawei_combined/Forecast_Only",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B monotone EVT_C4 huawei_combined/Forecast_Only",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B monotone SCP_abs huawei_combined/Forecast_Only",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B monotone SCP_norm huawei_combined/Forecast_Only",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B EVT_C4 huawei_combined/Seasonal_Naive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B monotone EVT_C4 huawei_combined/Seasonal_Naive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B monotone SCP_abs huawei_combined/Seasonal_Naive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B monotone SCP_norm huawei_combined/Seasonal_Naive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B EVT_C4 huawei_combined/Linear_Seasonal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B monotone EVT_C4 huawei_combined/Linear_Seasonal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B monotone SCP_abs huawei_combined/Linear_Seasonal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B monotone SCP_norm huawei_combined/Linear_Seasonal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B EVT_C4 huawei_combined/TCN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B monotone EVT_C4 huawei_combined/TCN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B monotone SCP_abs huawei_combined/TCN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B monotone SCP_norm huawei_combined/TCN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B monotone CQR(QTCN0.99) huawei_combined/TCN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C RiskAware_v12 azure/Reactive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C RiskAwareC azure/Reactive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C RiskAware_v12 azure/Forecast_Only",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C RiskAwareC azure/Forecast_Only",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C RiskAware_v12 azure/Seasonal_Naive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C RiskAwareC azure/Seasonal_Naive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C RiskAware_v12 azure/Linear_Seasonal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C RiskAwareC azure/Linear_Seasonal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C RiskAware_v12 azure/TCN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C RiskAwareC azure/TCN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C RiskAware_v12 huawei_combined/Reactive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C RiskAwareC huawei_combined/Reactive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C RiskAware_v12 huawei_combined/Forecast_Only",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C RiskAwareC huawei_combined/Forecast_Only",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C RiskAware_v12 huawei_combined/Seasonal_Naive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C RiskAwareC huawei_combined/Seasonal_Naive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C RiskAware_v12 huawei_combined/Linear_Seasonal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C RiskAwareC huawei_combined/Linear_Seasonal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C RiskAware_v12 huawei_combined/TCN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C RiskAwareC huawei_combined/TCN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C v12 CVaR R1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C v12 CVaR R2",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C v12 CVaR R3",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C v12 CVaR R4",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C v12 CVaR R5",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D dynamic min <= fixed cost",
+      "ok": true,
+      "detail": "max ratio 1.0100"
+    },
+    {
+      "name": "D regret recompute extreme_sla",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D regret recompute extreme_sla_p95",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D regret recompute request_sla",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "E no NaN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "E SLA range",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "E comparator rows",
+      "ok": true,
+      "detail": "678 vs 678"
+    },
+    {
+      "name": "E region rows",
+      "ok": true,
+      "detail": "110"
+    }
+  ]
+}

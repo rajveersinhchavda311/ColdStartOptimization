@@ -1,0 +1,34 @@
+\begin{table*}[!htbp]
+\caption{TOTAL COST UNDER ALTERNATIVE COLD:IDLE PENALTY RATIOS AND BREAK-EVEN RATIO $r^*$ AGAINST NO BUFFER (TCN, $\alpha=0.99$)}
+\label{tab:cost_ratio_sensitivity}
+\centering
+\renewcommand{\arraystretch}{1.15}
+\small
+\begin{tabular}{|l|l|c|c|c|c|c|}
+\hline
+\textbf{Dataset} & \textbf{Condition} & \textbf{5:1} & \textbf{10:1} & \textbf{20:1} & \textbf{50:1} & $r^*$ \\
+\hline
+Azure & C0 (no buffer) & 199.5M & 371.4M & 715.1M & 1746.5M & -- \\
+\hline
+Azure & C2 (dynamic Gaussian) & 221.7M & 235.8M & 264.0M & 348.5M & 5.7:1 \\
+\hline
+Azure & C3 (static EVT) & 357.1M & 358.3M & 360.7M & 368.0M & 9.6:1 \\
+\hline
+Azure & C4 (original fit)$^\dagger$ & 338.7M & 342.4M & 349.8M & 372.0M & 9.1:1 \\
+\hline
+Azure & \textbf{C4 (fixed)} & 486.7M & 487.1M & 488.0M & 490.6M & 13.4:1 \\
+\hline
+Huawei Combined & C0 (no buffer) & 1.339M & 2.469M & 4.730M & 11.512M & -- \\
+\hline
+Huawei Combined & C2 (dynamic Gaussian) & 1.793M & 1.928M & 2.199M & 3.011M & 7.3:1 \\
+\hline
+Huawei Combined & C3 (static EVT) & 3.275M & 3.387M & 3.611M & 4.283M & 14.5:1 \\
+\hline
+Huawei Combined & C4 (original fit)$^\dagger$ & 3.421M & 3.472M & 3.574M & 3.879M & 14.6:1 \\
+\hline
+Huawei Combined & \textbf{C4 (fixed)} & 3.752M & 3.798M & 3.889M & 4.162M & 16.1:1 \\
+\hline
+\end{tabular}
+\par\smallskip
+\parbox{\linewidth}{\footnotesize $r^*$: ratio at which the buffered policy and C0 have equal cost; above $r^*$ the buffer is cheaper. $^\dagger$GPD on $\varepsilon/\sigma_{\mathrm{train}}$.}
+\end{table*}

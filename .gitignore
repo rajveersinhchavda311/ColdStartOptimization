@@ -1,3 +1,15 @@
-﻿data/raw/
+# raw traces are downloaded separately (see data/README.md)
+data/raw/
 !data/processed/
 !data/processed/*.csv
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# local/editor files
+.vscode/
+.idea/
+
+# manuscript sources and review correspondence are kept private (not part of the public release)
+paper/

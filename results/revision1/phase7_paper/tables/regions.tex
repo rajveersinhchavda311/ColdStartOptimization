@@ -1,0 +1,28 @@
+\begin{table*}[!htbp]
+\caption{GENERALIZATION ACROSS SEVEN SERIES, RISKAWARE(TCN) WITH FIXED CALIBRATION ($\alpha=0.99$), NO RETUNING}
+\label{tab:regions}
+\centering
+\renewcommand{\arraystretch}{1.15}
+\small
+\begin{tabular}{|l|c|c|c|c|c|c|c|}
+\hline
+\textbf{Series} & \textbf{Drift}$^\ddagger$ & $\xi$ & \textbf{Ratio} & \textbf{VaR(0.99) exc.} & \textbf{Cost: base $\rightarrow$ wrapped} & \textbf{Ext.\ SLA: base $\rightarrow$ wrapped} & \textbf{CS Rate} \\
+\hline
+Azure & 1.10$\times$ & 0.255 & 2.33$\times$ & 1.34\% & 371.4M $\rightarrow$ 487.1M & 0.9436 $\rightarrow$ 0.9997 &0.29\% \\
+\hline
+Huawei Combined & 5.02$\times$ & 0.256 & 2.25$\times$ & 0.91\% & 2.469M $\rightarrow$ 3.798M & 0.5895 $\rightarrow$ 0.9401 &0.36\% \\
+\hline
+Huawei R1 & 6.82$\times$ & 0.321 & 2.46$\times$ & 1.00\% & 1.935M $\rightarrow$ 3.282M & 0.4051 $\rightarrow$ 0.8930 &0.44\% \\
+\hline
+Huawei R2 & 5.00$\times$ & 0.393 & 2.60$\times$ & 0.86\% & 0.505M $\rightarrow$ 0.996M & 0.4128 $\rightarrow$ 0.9251 &0.28\% \\
+\hline
+Huawei R3 & 1.29$\times$ & 0.112 & 1.69$\times$ & 0.87\% & 0.049M $\rightarrow$ 0.081M & 0.8372 $\rightarrow$ 0.9977 &0.16\% \\
+\hline
+Huawei R4 & 2.85$\times$ & 0.423 & 3.05$\times$ & 0.61\% & 1.017M $\rightarrow$ 1.574M & 0.6019 $\rightarrow$ 0.9984 &0.02\% \\
+\hline
+Huawei R5 & 1.42$\times$ & 0.050 & 1.47$\times$ & 1.05\% & 0.124M $\rightarrow$ 0.136M & 0.7230 $\rightarrow$ 0.9795 &0.32\% \\
+\hline
+\end{tabular}
+\par\smallskip
+\parbox{\linewidth}{\footnotesize $^\ddagger$Maximum test demand divided by the training $P_{99}$. Ratio $=\mathrm{CVaR}_z/K_{\mathrm{Gaussian}}(0.99)$. Nominal VaR exceedance is 1\%.}
+\end{table*}

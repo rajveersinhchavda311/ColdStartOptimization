@@ -1,0 +1,23 @@
+dataset,source,seed,seconds,epoch_log_lines,n_train
+azure,"phase6 (this run, seed 42)",42,197.0,16,11232
+azure,phase3 seed run,42,208.2,16,11232
+azure,phase3 seed run,1,132.7,11,11232
+azure,phase3 seed run,2,184.5,16,11232
+azure,phase3 seed run,3,214.0,18,11232
+azure,phase3 seed run,4,212.6,18,11232
+azure,phase3 seed run,5,128.5,11,11232
+azure,phase3 seed run,6,175.2,15,11232
+azure,phase3 seed run,7,185.0,16,11232
+azure,phase3 seed run,8,119.4,11,11232
+azure,phase3 seed run,9,139.5,12,11232
+huawei_combined,"phase6 (this run, seed 42)",42,183.8,7,25920
+huawei_combined,phase3 seed run,42,180.8,7,25920
+huawei_combined,phase3 seed run,1,148.1,6,25920
+huawei_combined,phase3 seed run,2,120.4,5,25920
+huawei_combined,phase3 seed run,3,126.5,5,25920
+huawei_combined,phase3 seed run,4,167.4,6,25920
+huawei_combined,phase3 seed run,5,116.2,4,25920
+huawei_combined,phase3 seed run,6,114.7,5,25920
+huawei_combined,phase3 seed run,7,155.9,6,25920
+huawei_combined,phase3 seed run,8,123.5,5,25920
+huawei_combined,phase3 seed run,9,205.5,8,25920

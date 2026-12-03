@@ -1,0 +1,47 @@
+{
+  "Reactive": {
+    "test_pred_max_abs_diff": 0.0,
+    "test_pred_rel_diff": 0.0,
+    "sigma_train": 30283.054231543145,
+    "sigma_train_rel_diff": 0.0,
+    "test_actual_identical": true,
+    "pass": true,
+    "fit_seconds": 0.01
+  },
+  "Forecast_Only": {
+    "test_pred_max_abs_diff": 0.0,
+    "test_pred_rel_diff": 0.0,
+    "sigma_train": 35984.46088941209,
+    "sigma_train_rel_diff": 0.0,
+    "test_actual_identical": true,
+    "pass": true,
+    "fit_seconds": 0.01
+  },
+  "Seasonal_Naive": {
+    "test_pred_max_abs_diff": 0.0,
+    "test_pred_rel_diff": 0.0,
+    "sigma_train": 56669.90443261156,
+    "sigma_train_rel_diff": 0.0,
+    "test_actual_identical": true,
+    "pass": true,
+    "fit_seconds": 0.01
+  },
+  "Linear_Seasonal": {
+    "test_pred_max_abs_diff": 0.0,
+    "test_pred_rel_diff": 0.0,
+    "sigma_train": 27856.487149082273,
+    "sigma_train_rel_diff": 1.3059718505143837e-16,
+    "test_actual_identical": true,
+    "pass": true,
+    "fit_seconds": 0.01
+  },
+  "TCN": {
+    "test_pred_max_abs_diff": 0.0,
+    "test_pred_rel_diff": 0.0,
+    "sigma_train": 22536.492745438274,
+    "sigma_train_rel_diff": 1.6142612997437651e-16,
+    "test_actual_identical": true,
+    "pass": true,
+    "fit_seconds": 220.51
+  }
+}

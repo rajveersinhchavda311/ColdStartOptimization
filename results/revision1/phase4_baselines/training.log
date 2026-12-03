@@ -1,0 +1,40 @@
+R1 Reactive: PASS {'sigma_train': 140.103737593953, 'seconds': 0.0, 'sigma_rel': 0.0, 'xi_diff': 0.0, 'cvar_diff': 0.0, 'pass': True}
+R1 Forecast_Only: PASS {'sigma_train': 98.97332135492543, 'seconds': 0.0, 'sigma_rel': 0.0, 'xi_diff': 0.0, 'cvar_diff': 0.0, 'pass': True}
+R1 Seasonal_Naive: PASS {'sigma_train': 86.48112964750186, 'seconds': 0.0, 'sigma_rel': 0.0, 'xi_diff': 0.0, 'cvar_diff': 0.0, 'pass': True}
+R1 Linear_Seasonal: PASS {'sigma_train': 77.80978863792936, 'seconds': 0.0, 'sigma_rel': 0.0, 'xi_diff': 0.0, 'cvar_diff': 0.0, 'pass': True}
+R1 TCN: PASS {'sigma_train': 61.18724068133674, 'seconds': 111.8, 'sigma_rel': 0.0, 'xi_diff': 0.0, 'cvar_diff': 0.0, 'pass': True}
+R1 Static_P90: PASS {'sigma_train': 106.80320586556957, 'seconds': 0.0, 'pass': True}
+R2 Reactive: PASS {'sigma_train': 25.54913642180855, 'seconds': 0.0, 'sigma_rel': 0.0, 'xi_diff': 0.0, 'cvar_diff': 0.0, 'pass': True}
+R2 Forecast_Only: PASS {'sigma_train': 19.189387293577983, 'seconds': 0.0, 'sigma_rel': 0.0, 'xi_diff': 0.0, 'cvar_diff': 0.0, 'pass': True}
+R2 Seasonal_Naive: PASS {'sigma_train': 18.99302144300069, 'seconds': 0.0, 'sigma_rel': 0.0, 'xi_diff': 0.0, 'cvar_diff': 0.0, 'pass': True}
+R2 Linear_Seasonal: PASS {'sigma_train': 16.53367000632599, 'seconds': 0.0, 'sigma_rel': 0.0, 'xi_diff': 0.0, 'cvar_diff': 0.0, 'pass': True}
+R2 TCN: PASS {'sigma_train': 15.134234832377834, 'seconds': 89.2, 'sigma_rel': 0.0, 'xi_diff': 0.0, 'cvar_diff': 0.0, 'pass': True}
+R2 Static_P90: PASS {'sigma_train': 20.575481754906264, 'seconds': 0.0, 'pass': True}
+R3 Reactive: PASS {'sigma_train': 5.436055044280222, 'seconds': 0.0, 'sigma_rel': 0.0, 'xi_diff': 0.0, 'cvar_diff': 0.0, 'pass': True}
+R3 Forecast_Only: PASS {'sigma_train': 5.617446363795566, 'seconds': 0.0, 'sigma_rel': 0.0, 'xi_diff': 0.0, 'cvar_diff': 0.0, 'pass': True}
+R3 Seasonal_Naive: PASS {'sigma_train': 2.7233223765207315, 'seconds': 0.0, 'sigma_rel': 0.0, 'xi_diff': 0.0, 'cvar_diff': 0.0, 'pass': True}
+R3 Linear_Seasonal: PASS {'sigma_train': 2.5454232560091983, 'seconds': 0.0, 'sigma_rel': 0.0, 'xi_diff': 0.0, 'cvar_diff': 0.0, 'pass': True}
+R3 TCN: PASS {'sigma_train': 1.4975950280980335, 'seconds': 315.6, 'sigma_rel': 0.0, 'xi_diff': 0.0, 'cvar_diff': 0.0, 'pass': True}
+R3 Static_P90: PASS {'sigma_train': 5.252125080682163, 'seconds': 0.0, 'pass': True}
+R4 Reactive: PASS {'sigma_train': 42.319843742400884, 'seconds': 0.0, 'sigma_rel': 0.0, 'xi_diff': 0.0, 'cvar_diff': 0.0, 'pass': True}
+R4 Forecast_Only: PASS {'sigma_train': 30.399939939807318, 'seconds': 0.0, 'sigma_rel': 0.0, 'xi_diff': 0.0, 'cvar_diff': 0.0, 'pass': True}
+R4 Seasonal_Naive: PASS {'sigma_train': 16.892397534270145, 'seconds': 0.0, 'sigma_rel': 0.0, 'xi_diff': 0.0, 'cvar_diff': 0.0, 'pass': True}
+R4 Linear_Seasonal: PASS {'sigma_train': 16.140525362398797, 'seconds': 0.0, 'sigma_rel': 0.0, 'xi_diff': 0.0, 'cvar_diff': 0.0, 'pass': True}
+R4 TCN: PASS {'sigma_train': 14.621648316553523, 'seconds': 142.0, 'sigma_rel': 0.0, 'xi_diff': 0.0, 'cvar_diff': 0.0, 'pass': True}
+R4 Static_P90: PASS {'sigma_train': 28.89990132665567, 'seconds': 0.0, 'pass': True}
+R5 Reactive: PASS {'sigma_train': 7.970075688473293, 'seconds': 0.0, 'sigma_rel': 0.0, 'xi_diff': 0.0, 'cvar_diff': 0.0, 'pass': True}
+R5 Forecast_Only: PASS {'sigma_train': 7.240384000896033, 'seconds': 0.0, 'sigma_rel': 0.0, 'xi_diff': 0.0, 'cvar_diff': 0.0, 'pass': True}
+R5 Seasonal_Naive: PASS {'sigma_train': 4.551633219806641, 'seconds': 0.0, 'sigma_rel': 0.0, 'xi_diff': 0.0, 'cvar_diff': 0.0, 'pass': True}
+R5 Linear_Seasonal: PASS {'sigma_train': 4.305836188613583, 'seconds': 0.0, 'sigma_rel': 0.0, 'xi_diff': 0.0, 'cvar_diff': 0.0, 'pass': True}
+R5 TCN: PASS {'sigma_train': 3.461319204164348, 'seconds': 271.8, 'sigma_rel': 0.0, 'xi_diff': 0.0, 'cvar_diff': 0.0, 'pass': True}
+R5 Static_P90: PASS {'sigma_train': 7.221029088885996, 'seconds': 0.0, 'pass': True}
+SUMMARY: ALL GATES PASS
+azure shim gate (MSE passthrough): rel diff 0.00e+00 -> PASS
+azure tau 0.95: done in 176s
+azure tau 0.99: done in 130s
+azure tau 0.995: done in 118s
+huawei_combined shim gate (MSE passthrough): rel diff 0.00e+00 -> PASS
+huawei_combined tau 0.95: done in 188s
+huawei_combined tau 0.99: done in 219s
+huawei_combined tau 0.995: done in 170s
+SUMMARY: ALL OK

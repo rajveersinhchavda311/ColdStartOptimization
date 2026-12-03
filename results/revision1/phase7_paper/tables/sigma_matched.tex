@@ -1,0 +1,20 @@
+\begin{table}[!htbp]
+\caption{MINIMUM COST TO REACH AN SLA TARGET ON THE STATIC-$\sigma$ AND DYNAMIC-$\sigma$ FRONTIERS (TCN, ANY $K$)}
+\label{tab:sigma_matched}
+\centering
+\renewcommand{\arraystretch}{1.15}
+\footnotesize
+\begin{tabular}{|l|l|c|c|c|}
+\hline
+\textbf{Dataset} & \textbf{Target} & \textbf{Static $\sigma$} & \textbf{Dynamic $\sigma$} & \textbf{Dynamic vs static} \\
+\hline
+Azure & Extreme SLA $\geq$ 0.995 & 315.2M & 353.6M & +12\% \\
+\hline
+Azure & Request SLA $\geq$ 0.9999 & 358.7M & 432.5M & +21\% \\
+\hline
+Huawei Combined & Extreme SLA $\geq$ 0.93 & 6.34M & 3.29M & $-$48\% \\
+\hline
+Huawei Combined & Request SLA $\geq$ 0.995 & 5.09M & 2.99M & $-$41\% \\
+\hline
+\end{tabular}
+\end{table}

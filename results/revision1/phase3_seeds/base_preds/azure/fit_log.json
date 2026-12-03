@@ -1,0 +1,43 @@
+{
+  "gate_seed42_rel_diff": 0.0,
+  "42": {
+    "seconds": 208.2,
+    "epoch_log_lines": 16
+  },
+  "1": {
+    "seconds": 132.7,
+    "epoch_log_lines": 11
+  },
+  "2": {
+    "seconds": 184.5,
+    "epoch_log_lines": 16
+  },
+  "3": {
+    "seconds": 214.0,
+    "epoch_log_lines": 18
+  },
+  "4": {
+    "seconds": 212.6,
+    "epoch_log_lines": 18
+  },
+  "5": {
+    "seconds": 128.5,
+    "epoch_log_lines": 11
+  },
+  "6": {
+    "seconds": 175.2,
+    "epoch_log_lines": 15
+  },
+  "7": {
+    "seconds": 185.0,
+    "epoch_log_lines": 16
+  },
+  "8": {
+    "seconds": 119.4,
+    "epoch_log_lines": 11
+  },
+  "9": {
+    "seconds": 139.5,
+    "epoch_log_lines": 12
+  }
+}

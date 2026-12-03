@@ -1,0 +1,30 @@
+\begin{table*}[!htbp]
+\caption{SENSITIVITY OF THE FIXED METHOD (TCN; ONE FACTOR AT A TIME AROUND $\alpha=0.99$, $W=30$, $\theta=P_{90}$; $W$ ENTERS BOTH THE FIT AND INFERENCE)}
+\label{tab:sensitivity_analysis}
+\centering
+\renewcommand{\arraystretch}{1.15}
+\small
+\begin{tabular}{|c|c|c|c|c|c|c|c|c|c|}
+\hline
+& & & & \multicolumn{3}{c|}{\textbf{Azure}} & \multicolumn{3}{c|}{\textbf{Huawei Combined}} \\ \hline \textbf{Factor} & $\alpha$ & $W$ & $\theta$ & Req.\ SLA & Ext.\ SLA & Cost & Req.\ SLA & Ext.\ SLA & Cost \\
+\hline
+$\alpha$ & 0.95 & 30 & $P_{90}$ & 0.99932 & 0.9889 & 278.5M & 0.99169 & 0.8819 & 2.203M \\
+\hline
+$\alpha$ & 0.975 & 30 & $P_{90}$ & 0.99974 & 0.9951 & 353.3M & 0.99449 & 0.9164 & 2.782M \\
+\hline
+\textbf{$\alpha$} & \textbf{0.99} & \textbf{30} & \textbf{$P_{90}$} & \textbf{0.99996} & \textbf{0.9997} & \textbf{487.1M} & \textbf{0.99635} & \textbf{0.9401} & \textbf{3.798M} \\
+\hline
+$\alpha$ & 0.995 & 30 & $P_{90}$ & 1.00000 & 1.0000 & 615.9M & 0.99724 & 0.9523 & 4.764M \\
+\hline
+$W$ & 0.99 & 15 & $P_{90}$ & 0.99990 & 1.0000 & 559.2M & 0.99664 & 0.9475 & 3.949M \\
+\hline
+$W$ & 0.99 & 60 & $P_{90}$ & 0.99994 & 0.9990 & 382.9M & 0.99614 & 0.9372 & 3.905M \\
+\hline
+$W$ & 0.99 & 120 & $P_{90}$ & 0.99993 & 0.9977 & 377.0M & 0.99536 & 0.9221 & 4.322M \\
+\hline
+$\theta$ & 0.99 & 30 & $P_{85}$ & 0.99996 & 0.9997 & 485.8M & 0.99630 & 0.9394 & 3.757M \\
+\hline
+$\theta$ & 0.99 & 30 & $P_{95}$ & 0.99992 & 0.9988 & 448.6M & 0.99644 & 0.9413 & 3.867M \\
+\hline
+\end{tabular}
+\end{table*}

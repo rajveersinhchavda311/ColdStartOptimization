@@ -1,0 +1,28 @@
+\begin{table*}[!htbp]
+\caption{RISK-AWARE RESULTS, FIXED CALIBRATION ($\alpha=0.99$, $W=30$, $\theta=P_{90}$; HUAWEI COMBINED, 8,640 TIMESTEPS)}
+\label{tab:huawei_phase2}
+\centering
+\renewcommand{\arraystretch}{1.15}
+\small
+\begin{tabular}{|l|c|c|c|c|c|c|c|}
+\hline
+\textbf{Model} & \textbf{Req.\ SLA} & \textbf{Ext.\ SLA (P99)} & \textbf{Ext.\ SLA (P95)} & \textbf{Total Cost} & \textbf{Cold Starts} & \textbf{CS Rate} & \textbf{CS Reduction} \\
+\hline
+RiskAware(Reactive) & 0.99770 & 0.9599 & 0.9847 & 6{,}118{,}596 & 5{,}745 & 0.0031 & $-98.8\%$ \\
+\hline
+RiskAware(Forecast Only) & 0.99739 & 0.9540 & 0.9826 & 5{,}857{,}825 & 6{,}524 & 0.0030 & $-98.2\%$ \\
+\hline
+RiskAware(Seasonal Naive) & 0.99677 & 0.9505 & 0.9789 & 3{,}873{,}402 & 8{,}054 & 0.0038 & $-97.0\%$ \\
+\hline
+RiskAware(Linear Seasonal) & 0.99657 & 0.9452 & 0.9773 & 3{,}676{,}791 & 8{,}553 & 0.0041 & $-97.0\%$ \\
+\hline
+RiskAware(TCN) & 0.99635 & 0.9401 & 0.9759 & 3{,}797{,}931 & 9{,}099 & 0.0036 & $-96.0\%$ \\
+\hline
+RiskAware(TCN), original fit$^\dagger$ & 0.99592 & 0.9339 & 0.9731 & 3{,}471{,}659 & 10{,}189 & 0.0042 & $-95.5\%$ \\
+\hline
+Static P90 (unwrapped reference) & 0.93197 & 0.4711 & 0.6169 & 3{,}078{,}645 & 169{,}759 & 0.1193 & -- \\
+\hline
+\end{tabular}
+\par\smallskip
+\parbox{\linewidth}{\footnotesize $^\dagger$Original (submitted) calibration: GPD fitted on residuals standardized by the global $\sigma_{\mathrm{train}}$ but applied with the rolling $\sigma_t$ (Section~\ref{sec:calibration}). CS = cold-start; reduction relative to the same unbuffered base model (Table~\ref{tab:phase1_baseline} / Table~\ref{tab:huawei_phase1}).}
+\end{table*}

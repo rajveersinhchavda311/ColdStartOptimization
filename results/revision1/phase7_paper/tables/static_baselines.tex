@@ -1,0 +1,36 @@
+\begin{table*}[!htbp]
+\caption{STATIC PERCENTILE PROVISIONING AND THE WRAPPED DEMAND-DISPERSION VARIANT RISKAWARE(STATIC P90) (FIXED CALIBRATION, $\alpha=0.99$)}
+\label{tab:static_baselines}
+\centering
+\renewcommand{\arraystretch}{1.15}
+\small
+\begin{tabular}{|l|l|c|c|c|c|c|}
+\hline
+\textbf{Dataset} & \textbf{Policy} & \textbf{Total Cost} & \textbf{Req.\ SLA} & \textbf{Ext.\ SLA (P99)} & \textbf{Ext.\ SLA (P95)} & \textbf{CS Rate} \\
+\hline
+Azure & Static P90 & 370{,}907{,}591 & 0.99248 & 0.8650 & 0.9293 & 0.1514 \\
+\hline
+Azure & Static P95 & 351{,}480{,}291 & 0.99666 & 0.8958 & 0.9623 & 0.0769 \\
+\hline
+Azure & Static P99 & 508{,}910{,}869 & 0.99979 & 0.9758 & 0.9977 & 0.0069 \\
+\hline
+Azure & Static P99.9 & 1{,}705{,}911{,}882 & 1.00000 & 1.0000 & 1.0000 & 0.0000 \\
+\hline
+Azure & RiskAware(Static P90) & 599{,}759{,}280 & 0.99991 & 0.9915 & 0.9990 & 0.0051 \\
+\hline
+Azure & \textbf{RiskAware(TCN)} & 487{,}090{,}627 & 0.99996 & 0.9997 & 0.9997 & 0.0029 \\
+\hline
+Huawei Combined & Static P90 & 3{,}078{,}645 & 0.93197 & 0.4711 & 0.6169 & 0.1193 \\
+\hline
+Huawei Combined & Static P95 & 3{,}082{,}964 & 0.96549 & 0.5886 & 0.7707 & 0.0625 \\
+\hline
+Huawei Combined & Static P99 & 4{,}105{,}004 & 0.98901 & 0.8005 & 0.9270 & 0.0174 \\
+\hline
+Huawei Combined & Static P99.9 & 6{,}167{,}160 & 0.99541 & 0.9166 & 0.9695 & 0.0023 \\
+\hline
+Huawei Combined & RiskAware(Static P90) & 5{,}203{,}457 & 0.99680 & 0.9419 & 0.9787 & 0.0042 \\
+\hline
+Huawei Combined & \textbf{RiskAware(TCN)} & 3{,}797{,}931 & 0.99635 & 0.9401 & 0.9759 & 0.0036 \\
+\hline
+\end{tabular}
+\end{table*}

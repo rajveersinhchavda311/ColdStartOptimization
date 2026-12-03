@@ -1,0 +1,22 @@
+\begin{table*}[!htbp]
+\caption{CAUSAL TAIL RECALIBRATION VS.\ THE FROZEN FIT: COST AT THE FROZEN FIT'S OWN SLA ($\alpha=0.99$), MEDIAN [MIN, MAX] OVER 35 MODEL $\times$ SERIES CASES (5 BASE MODELS $\times$ AZURE, HUAWEI COMBINED, R1--R5)}
+\label{tab:recalibration}
+\centering
+\renewcommand{\arraystretch}{1.15}
+\small
+\begin{tabular}{|l|c|c|c|c|}
+\hline
+& \multicolumn{2}{c|}{\textbf{Matched extreme SLA}} & \multicolumn{2}{c|}{\textbf{Matched request SLA}} \\ \hline \textbf{Variant} & $\Delta$ cost vs.\ frozen & Cheaper & $\Delta$ cost vs.\ frozen & Cheaper \\
+\hline
+Fit on train + validation & +3.2\% [$-$0.3\%, +15.0\%] & 3/35 & +3.3\% [$-$0.3\%, +15.0\%] & 2/35 \\
+\hline
+Daily refit, last 7 days & +5.3\% [$-$10.8\%, +18.9\%] & 7/34 & +5.4\% [$-$10.8\%, +18.9\%] & 4/33 \\
+\hline
+Daily refit, last 14 days & +4.4\% [$-$5.3\%, +15.2\%] & 6/34 & +4.6\% [$-$5.3\%, +15.2\%] & 4/33 \\
+\hline
+Daily refit, expanding & +2.9\% [$-$0.6\%, +21.8\%] & 3/35 & +2.9\% [$-$0.3\%, +21.8\%] & 1/35 \\
+\hline
+\end{tabular}
+\par\smallskip
+\parbox{\linewidth}{\footnotesize Every variant is causal: a refit at the start of test day $k$ uses only residuals observed before it. Cases where a variant never reaches the target on the $\alpha$ grid are excluded from its count.}
+\end{table*}

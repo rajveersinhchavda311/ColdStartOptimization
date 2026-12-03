@@ -1,0 +1,22 @@
+\begin{table*}[!htbp]
+\caption{BASE-FORECAST BEHAVIOUR ON THE 151 EXTREME MINUTES (HUAWEI COMBINED; INVOCATIONS/MIN; FIXED BUFFER AT $\alpha=0.99$)}
+\label{tab:extreme_diag}
+\centering
+\renewcommand{\arraystretch}{1.15}
+\small
+\begin{tabular}{|l|c|c|c|c|c|c|}
+\hline
+\textbf{Base model} & \textbf{Mean under-pred.} & \textbf{MAE ext./all} & \textbf{$\sigma_t$ ext./all} & \textbf{Buffer at ext.} & \textbf{Lag}$^\S$ & \textbf{Cold units in ext.} \\
+\hline
+Reactive & 543 & 595 / 115 & 224 / 175 & 897 & 1 & 95.9\% \\
+\hline
+Seasonal Naive & 315 & 349 / 62 & 145 / 87 & 733 & 0 & 84.5\% \\
+\hline
+Linear Seasonal & 397 & 399 / 59 & 137 / 83 & 702 & 5 & 88.0\% \\
+\hline
+TCN & 374 & 375 / 50 & 125 / 72 & 748 & 5 & 90.5\% \\
+\hline
+\end{tabular}
+\par\smallskip
+\parbox{\linewidth}{\footnotesize $^\S$Shift $k\in\{0,\ldots,5\}$ minimizing $|\hat d_t-d_{t-k}|$ over the extreme minutes (5 = edge of the tested range).}
+\end{table*}

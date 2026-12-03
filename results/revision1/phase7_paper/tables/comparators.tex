@@ -1,0 +1,32 @@
+\begin{table*}[!htbp]
+\caption{COST (MILLIONS) TO REACH AN SLA TARGET: EVT-CVaR VS.\ UNCERTAINTY-AWARE COMPARATORS (TCN BASE; SAME SPLITS AND SIMULATOR; CHEAPEST IN BOLD; -- = TARGET NOT REACHED ON THE LEVEL GRID)}
+\label{tab:comparators}
+\centering
+\renewcommand{\arraystretch}{1.15}
+\small
+\begin{tabular}{|l|l|c|c|c|c|c|c|c|}
+\hline
+\textbf{Dataset} & \textbf{Target} & \textbf{EVT-CVaR} & \textbf{SCP $\sigma$-norm.} & \textbf{SCP abs.} & \textbf{ACI} & \textbf{CQR} & \textbf{Static-$\sigma$ frontier} & \textbf{Dyn.-$\sigma$ frontier} \\
+\hline
+Azure & Ext. SLA $\geq$ 0.99 & 300.2 & 288.8 & 265.9 & 333.8 & \textbf{225.7} & 264.2 & 290.8 \\
+\hline
+Azure & Ext. SLA $\geq$ 0.995 & 353.3 & 391.9 & 316.6 & 381.3 & \textbf{268.1} & 315.2 & 353.6 \\
+\hline
+Azure & Req. SLA $\geq$ 0.9995 & 331.6 & 321.8 & 265.9 & 333.8 & \textbf{254.9} & 267.7 & 304.2 \\
+\hline
+Azure & Req. SLA $\geq$ 0.9999 & 487.1 & 449.7 & 370.1 & 527.5 & 377.3 & \textbf{358.7} & 432.5 \\
+\hline
+Huawei Combined & Ext. SLA $\geq$ 0.9 & 2.61 & 2.51 & 6.15 & 3.24 & 3.19 & 4.79 & \textbf{2.48} \\
+\hline
+Huawei Combined & Ext. SLA $\geq$ 0.93 & 3.31 & 3.33 & -- & 4.84 & 4.61 & 6.34 & \textbf{3.29} \\
+\hline
+Huawei Combined & Ext. SLA $\geq$ 0.95 & 4.76 & 4.94 & -- & 7.98 & 5.20 & 9.46 & \textbf{4.52} \\
+\hline
+Huawei Combined & Req. SLA $\geq$ 0.99 & 2.20 & 2.03 & 3.28 & 2.17 & 2.07 & 3.15 & \textbf{2.02} \\
+\hline
+Huawei Combined & Req. SLA $\geq$ 0.995 & 3.00 & 3.33 & 6.15 & 4.84 & 3.76 & 5.09 & \textbf{2.99} \\
+\hline
+\end{tabular}
+\par\smallskip
+\parbox{\linewidth}{\footnotesize SCP = split conformal prediction on validation residuals (absolute or $\sigma_t$-normalized scores); ACI = adaptive conformal inference ($\gamma=0.005$); CQR = conformalized quantile regression around a pinball-loss Quantile-TCN ($\tau=0.99$). Method columns are evaluated on a 16-level grid $\alpha\in[0.90,0.9995]$; frontier columns use a fine $K$ grid.}
+\end{table*}

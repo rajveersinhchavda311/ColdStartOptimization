@@ -1,0 +1,28 @@
+\begin{table*}[!htbp]
+\caption{STATISTICAL ROBUSTNESS OF RISKAWARE(TCN), FIXED CALIBRATION: POINT ESTIMATE WITH 95\% MOVING-BLOCK BOOTSTRAP CI (BLOCK 60 MIN, $B=1000$, SEED 42) AND MEAN $\pm$ SD OVER 10 TCN TRAINING SEEDS}
+\label{tab:robustness}
+\centering
+\renewcommand{\arraystretch}{1.15}
+\small
+\begin{tabular}{|l|c|c|c|c|}
+\hline
+& \multicolumn{2}{c|}{\textbf{Azure}} & \multicolumn{2}{c|}{\textbf{Huawei Combined}} \\ \hline \textbf{Metric} & Block bootstrap & 10 seeds & Block bootstrap & 10 seeds \\
+\hline
+Total cost & 487.1M [470.3M, 505.3M] & 487.5M $\pm$ 10.1M & 3.798M [3.356M, 4.361M] & 3.722M $\pm$ 0.046M \\
+\hline
+Request SLA & 0.99996 [0.99993, 0.99999] & 0.99997 $\pm$ 0.00001 & 0.9964 [0.9935, 0.9986] & 0.9963 $\pm$ 0.00005 \\
+\hline
+Extreme SLA (P99) & 0.9997 [0.9991, 1.0000] & 0.9998 $\pm$ 0.00023 & 0.940 [0.904, 0.977] & 0.939 $\pm$ 0.00063 \\
+\hline
+Extreme SLA (P95) & 0.9997 [0.9993, 0.9999] & 0.9997 $\pm$ 0.00009 & 0.9759 [0.9590, 0.9904] & 0.9755 $\pm$ 0.00032 \\
+\hline
+Cold-start rate & 0.29\% [0.13\%, 0.45\%] & 0.28\% $\pm$ 0.05\% & 0.36\% [0.23\%, 0.49\%] & 0.37\% $\pm$ 0.01\% \\
+\hline
+GPD shape $\xi$ & -- & 0.258 $\pm$ 0.015 & -- & 0.240 $\pm$ 0.007 \\
+\hline
+$\mathrm{CVaR}_z$ & -- & 6.233 $\pm$ 0.125 & -- & 5.878 $\pm$ 0.092 \\
+\hline
+VaR(0.99) exceedance & -- & 1.40\% $\pm$ 0.05\% & -- & 0.95\% $\pm$ 0.03\% \\
+\hline
+\end{tabular}
+\end{table*}

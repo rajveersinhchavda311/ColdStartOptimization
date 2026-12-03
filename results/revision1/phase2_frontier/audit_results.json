@@ -1,0 +1,726 @@
+{
+  "passed": 144,
+  "total": 144,
+  "checks": [
+    {
+      "name": "A gates",
+      "ok": true,
+      "detail": "36/36"
+    },
+    {
+      "name": "B RiskAwareC azure/Forecast_Only",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B v12 azure/Forecast_Only",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B C1 azure/Forecast_Only",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B C2 azure/Forecast_Only",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B C3 azure/Forecast_Only",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B K=0 static azure/Forecast_Only",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C monotone cold static azure/Forecast_Only",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B K=0 dynamic azure/Forecast_Only",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C monotone cold dynamic azure/Forecast_Only",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D breakeven C1_static_gaussian azure/Forecast_Only",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D breakeven C2_dynamic_gaussian azure/Forecast_Only",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D breakeven C3_static_evt azure/Forecast_Only",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D breakeven C4_v12_dynamic_evt azure/Forecast_Only",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D breakeven C4_dynamic_evt_consistent azure/Forecast_Only",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B RiskAwareC azure/Linear_Seasonal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B v12 azure/Linear_Seasonal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B C1 azure/Linear_Seasonal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B C2 azure/Linear_Seasonal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B C3 azure/Linear_Seasonal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B K=0 static azure/Linear_Seasonal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C monotone cold static azure/Linear_Seasonal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B K=0 dynamic azure/Linear_Seasonal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C monotone cold dynamic azure/Linear_Seasonal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D breakeven C1_static_gaussian azure/Linear_Seasonal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D breakeven C2_dynamic_gaussian azure/Linear_Seasonal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D breakeven C3_static_evt azure/Linear_Seasonal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D breakeven C4_v12_dynamic_evt azure/Linear_Seasonal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D breakeven C4_dynamic_evt_consistent azure/Linear_Seasonal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B RiskAwareC azure/Reactive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B v12 azure/Reactive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B C1 azure/Reactive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B C2 azure/Reactive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B C3 azure/Reactive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B K=0 static azure/Reactive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C monotone cold static azure/Reactive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B K=0 dynamic azure/Reactive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C monotone cold dynamic azure/Reactive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D breakeven C1_static_gaussian azure/Reactive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D breakeven C2_dynamic_gaussian azure/Reactive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D breakeven C3_static_evt azure/Reactive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D breakeven C4_v12_dynamic_evt azure/Reactive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D breakeven C4_dynamic_evt_consistent azure/Reactive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B RiskAwareC azure/Seasonal_Naive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B v12 azure/Seasonal_Naive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B C1 azure/Seasonal_Naive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B C2 azure/Seasonal_Naive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B C3 azure/Seasonal_Naive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B K=0 static azure/Seasonal_Naive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C monotone cold static azure/Seasonal_Naive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B K=0 dynamic azure/Seasonal_Naive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C monotone cold dynamic azure/Seasonal_Naive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D breakeven C1_static_gaussian azure/Seasonal_Naive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D breakeven C2_dynamic_gaussian azure/Seasonal_Naive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D breakeven C3_static_evt azure/Seasonal_Naive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D breakeven C4_v12_dynamic_evt azure/Seasonal_Naive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D breakeven C4_dynamic_evt_consistent azure/Seasonal_Naive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B RiskAwareC azure/TCN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B v12 azure/TCN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B C1 azure/TCN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B C2 azure/TCN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B C3 azure/TCN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B K=0 static azure/TCN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C monotone cold static azure/TCN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B K=0 dynamic azure/TCN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C monotone cold dynamic azure/TCN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D breakeven C1_static_gaussian azure/TCN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D breakeven C2_dynamic_gaussian azure/TCN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D breakeven C3_static_evt azure/TCN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D breakeven C4_v12_dynamic_evt azure/TCN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D breakeven C4_dynamic_evt_consistent azure/TCN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B RiskAwareC huawei_combined/Forecast_Only",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B v12 huawei_combined/Forecast_Only",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B C1 huawei_combined/Forecast_Only",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B C2 huawei_combined/Forecast_Only",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B C3 huawei_combined/Forecast_Only",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B K=0 static huawei_combined/Forecast_Only",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C monotone cold static huawei_combined/Forecast_Only",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B K=0 dynamic huawei_combined/Forecast_Only",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C monotone cold dynamic huawei_combined/Forecast_Only",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D breakeven C1_static_gaussian huawei_combined/Forecast_Only",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D breakeven C2_dynamic_gaussian huawei_combined/Forecast_Only",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D breakeven C3_static_evt huawei_combined/Forecast_Only",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D breakeven C4_v12_dynamic_evt huawei_combined/Forecast_Only",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D breakeven C4_dynamic_evt_consistent huawei_combined/Forecast_Only",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B RiskAwareC huawei_combined/Linear_Seasonal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B v12 huawei_combined/Linear_Seasonal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B C1 huawei_combined/Linear_Seasonal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B C2 huawei_combined/Linear_Seasonal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B C3 huawei_combined/Linear_Seasonal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B K=0 static huawei_combined/Linear_Seasonal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C monotone cold static huawei_combined/Linear_Seasonal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B K=0 dynamic huawei_combined/Linear_Seasonal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C monotone cold dynamic huawei_combined/Linear_Seasonal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D breakeven C1_static_gaussian huawei_combined/Linear_Seasonal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D breakeven C2_dynamic_gaussian huawei_combined/Linear_Seasonal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D breakeven C3_static_evt huawei_combined/Linear_Seasonal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D breakeven C4_v12_dynamic_evt huawei_combined/Linear_Seasonal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D breakeven C4_dynamic_evt_consistent huawei_combined/Linear_Seasonal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B RiskAwareC huawei_combined/Reactive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B v12 huawei_combined/Reactive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B C1 huawei_combined/Reactive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B C2 huawei_combined/Reactive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B C3 huawei_combined/Reactive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B K=0 static huawei_combined/Reactive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C monotone cold static huawei_combined/Reactive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B K=0 dynamic huawei_combined/Reactive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C monotone cold dynamic huawei_combined/Reactive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D breakeven C1_static_gaussian huawei_combined/Reactive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D breakeven C2_dynamic_gaussian huawei_combined/Reactive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D breakeven C3_static_evt huawei_combined/Reactive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D breakeven C4_v12_dynamic_evt huawei_combined/Reactive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D breakeven C4_dynamic_evt_consistent huawei_combined/Reactive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B RiskAwareC huawei_combined/Seasonal_Naive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B v12 huawei_combined/Seasonal_Naive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B C1 huawei_combined/Seasonal_Naive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B C2 huawei_combined/Seasonal_Naive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B C3 huawei_combined/Seasonal_Naive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B K=0 static huawei_combined/Seasonal_Naive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C monotone cold static huawei_combined/Seasonal_Naive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B K=0 dynamic huawei_combined/Seasonal_Naive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C monotone cold dynamic huawei_combined/Seasonal_Naive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D breakeven C1_static_gaussian huawei_combined/Seasonal_Naive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D breakeven C2_dynamic_gaussian huawei_combined/Seasonal_Naive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D breakeven C3_static_evt huawei_combined/Seasonal_Naive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D breakeven C4_v12_dynamic_evt huawei_combined/Seasonal_Naive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D breakeven C4_dynamic_evt_consistent huawei_combined/Seasonal_Naive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B RiskAwareC huawei_combined/TCN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B v12 huawei_combined/TCN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B C1 huawei_combined/TCN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B C2 huawei_combined/TCN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B C3 huawei_combined/TCN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B K=0 static huawei_combined/TCN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C monotone cold static huawei_combined/TCN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B K=0 dynamic huawei_combined/TCN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C monotone cold dynamic huawei_combined/TCN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D breakeven C1_static_gaussian huawei_combined/TCN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D breakeven C2_dynamic_gaussian huawei_combined/TCN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D breakeven C3_static_evt huawei_combined/TCN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D breakeven C4_v12_dynamic_evt huawei_combined/TCN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D breakeven C4_dynamic_evt_consistent huawei_combined/TCN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "E rows",
+      "ok": true,
+      "detail": "(30, 60, 770, 8020)"
+    },
+    {
+      "name": "E no NaN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "E SLA range",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

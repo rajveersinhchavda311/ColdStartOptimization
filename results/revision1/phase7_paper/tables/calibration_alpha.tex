@@ -1,0 +1,24 @@
+\begin{table*}[!htbp]
+\caption{CALIBRATION ACROSS CONFIDENCE LEVELS (8 SERIES: 4 BASE MODELS $\times$ 2 DATASETS, ROLLING-$\sigma_t$ STANDARDIZATION). RATIO $=$ MEDIAN REALIZED/NOMINAL VaR EXCEEDANCE; REJ.\ $=$ NUMBER OF SERIES REJECTED AT 5\% BY THE KUPIEC (COVERAGE) AND McNEIL--FREY (ES) TESTS.}
+\label{tab:calibration_alpha}
+\centering
+\renewcommand{\arraystretch}{1.15}
+\small
+\begin{tabular}{|c|c|c|c|c|c|c|c|c|c|}
+\hline
+& \multicolumn{3}{c|}{\textbf{Gaussian}} & \multicolumn{3}{c|}{\textbf{Empirical}} & \multicolumn{3}{c|}{\textbf{EVT (fixed)}} \\ \hline $\alpha$ & Ratio & Kupiec rej. & ES rej. & Ratio & Kupiec rej. & ES rej. & Ratio & Kupiec rej. & ES rej. \\
+\hline
+0.95 & 1.47 & 7/8 & 8/8 & 1.01 & 2/8 & 3/8 & 1.00 & 1/8 & 2/8 \\
+\hline
+0.975 & 2.05 & 8/8 & 8/8 & 1.06 & 1/8 & 3/8 & 1.06 & 0/8 & 1/8 \\
+\hline
+0.99 & 3.72 & 8/8 & 8/8 & 1.08 & 0/8 & 4/8 & 1.19 & 4/8 & 2/8 \\
+\hline
+0.995 & 5.95 & 8/8 & 8/8 & 1.04 & 1/8 & 4/8 & 1.02 & 1/8 & 3/8 \\
+\hline
+0.999 & 20.97 & 8/8 & 8/8 & 1.02 & 3/8 & 1/8 & 0.46 & 5/8 & 3/8 \\
+\hline
+\end{tabular}
+\par\smallskip
+\parbox{\linewidth}{\footnotesize Seasonal Naive is excluded: on Azure its error is a persistent level bias that no rolling standard deviation captures (all methods fail).}
+\end{table*}

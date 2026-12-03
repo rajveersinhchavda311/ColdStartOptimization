@@ -24,10 +24,10 @@ Timestamp construction:
     timestamp = base_date + timedelta(seconds=time)
 
 Output:
-    dataset/processed/huawei/combined/full_series.csv
-    dataset/processed/huawei/R1/full_series.csv
+    data/processed/huawei/combined/full_series.csv
+    data/processed/huawei/R1/full_series.csv
     ...
-    dataset/processed/huawei/R5/full_series.csv
+    data/processed/huawei/R5/full_series.csv
 """
 
 import os
@@ -41,9 +41,10 @@ import matplotlib.dates as mdates
 # ---------------------------------------------------------------------------
 # Configuration
 # ---------------------------------------------------------------------------
-BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-RAW_DIR = os.path.join(BASE_DIR, "dataset", "raw", "huawei")
-OUT_DIR = os.path.join(BASE_DIR, "dataset", "processed", "huawei")
+# Paths are resolved from the repository root (this file lives in preprocessing/).
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+RAW_DIR = os.path.join(BASE_DIR, "data", "raw", "huawei")
+OUT_DIR = os.path.join(BASE_DIR, "data", "processed", "huawei")
 BASE_DATE = pd.Timestamp("2025-01-01 00:00:00")
 REGIONS = ["R1", "R2", "R3", "R4", "R5"]
 NUM_DAYS = 31  # day_00 to day_30

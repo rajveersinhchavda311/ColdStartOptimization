@@ -1,0 +1,246 @@
+{
+  "passed": 48,
+  "total": 48,
+  "checks": [
+    {
+      "name": "A gate azure/Reactive",
+      "ok": true,
+      "detail": "rel diff 0.0"
+    },
+    {
+      "name": "A gate azure/Forecast_Only",
+      "ok": true,
+      "detail": "rel diff 0.0"
+    },
+    {
+      "name": "A gate azure/Seasonal_Naive",
+      "ok": true,
+      "detail": "rel diff 0.0"
+    },
+    {
+      "name": "A gate azure/Linear_Seasonal",
+      "ok": true,
+      "detail": "rel diff 0.0"
+    },
+    {
+      "name": "A gate azure/TCN",
+      "ok": true,
+      "detail": "rel diff 0.0"
+    },
+    {
+      "name": "A gate huawei_combined/Reactive",
+      "ok": true,
+      "detail": "rel diff 0.0"
+    },
+    {
+      "name": "A gate huawei_combined/Forecast_Only",
+      "ok": true,
+      "detail": "rel diff 0.0"
+    },
+    {
+      "name": "A gate huawei_combined/Seasonal_Naive",
+      "ok": true,
+      "detail": "rel diff 0.0"
+    },
+    {
+      "name": "A gate huawei_combined/Linear_Seasonal",
+      "ok": true,
+      "detail": "rel diff 1.6403411263955684e-16"
+    },
+    {
+      "name": "A gate huawei_combined/TCN",
+      "ok": true,
+      "detail": "rel diff 7.025925244062404e-17"
+    },
+    {
+      "name": "B sigma_t azure/Reactive",
+      "ok": true,
+      "detail": "max rel diff 2.21e-16"
+    },
+    {
+      "name": "C VaR/CVaR azure/Reactive",
+      "ok": true,
+      "detail": "VaR 3.338755 vs 3.338755; CVaR 4.160499 vs 4.160499"
+    },
+    {
+      "name": "B sigma_t azure/Forecast_Only",
+      "ok": true,
+      "detail": "max rel diff 2.16e-16"
+    },
+    {
+      "name": "C VaR/CVaR azure/Forecast_Only",
+      "ok": true,
+      "detail": "VaR 3.332432 vs 3.332432; CVaR 4.278235 vs 4.278235"
+    },
+    {
+      "name": "B sigma_t azure/Seasonal_Naive",
+      "ok": true,
+      "detail": "max rel diff 2.14e-16"
+    },
+    {
+      "name": "C VaR/CVaR azure/Seasonal_Naive",
+      "ok": true,
+      "detail": "VaR 2.568385 vs 2.568385; CVaR 3.543542 vs 3.543542"
+    },
+    {
+      "name": "B sigma_t azure/Linear_Seasonal",
+      "ok": true,
+      "detail": "max rel diff 2.16e-16"
+    },
+    {
+      "name": "C VaR/CVaR azure/Linear_Seasonal",
+      "ok": true,
+      "detail": "VaR 3.207634 vs 3.207634; CVaR 4.160577 vs 4.160577"
+    },
+    {
+      "name": "B sigma_t azure/TCN",
+      "ok": true,
+      "detail": "max rel diff 2.15e-16"
+    },
+    {
+      "name": "C VaR/CVaR azure/TCN",
+      "ok": true,
+      "detail": "VaR 3.297714 vs 3.297714; CVaR 4.294923 vs 4.294923"
+    },
+    {
+      "name": "B sigma_t huawei_combined/Reactive",
+      "ok": true,
+      "detail": "max rel diff 3.14e-16"
+    },
+    {
+      "name": "C VaR/CVaR huawei_combined/Reactive",
+      "ok": true,
+      "detail": "VaR 3.107357 vs 3.107357; CVaR 3.803704 vs 3.803704"
+    },
+    {
+      "name": "B sigma_t huawei_combined/Forecast_Only",
+      "ok": true,
+      "detail": "max rel diff 3.04e-16"
+    },
+    {
+      "name": "C VaR/CVaR huawei_combined/Forecast_Only",
+      "ok": true,
+      "detail": "VaR 3.909856 vs 3.909856; CVaR 4.923912 vs 4.923912"
+    },
+    {
+      "name": "B sigma_t huawei_combined/Seasonal_Naive",
+      "ok": true,
+      "detail": "max rel diff 3.05e-16"
+    },
+    {
+      "name": "C VaR/CVaR huawei_combined/Seasonal_Naive",
+      "ok": true,
+      "detail": "VaR 2.666804 vs 2.666804; CVaR 4.370902 vs 4.370902"
+    },
+    {
+      "name": "B sigma_t huawei_combined/Linear_Seasonal",
+      "ok": true,
+      "detail": "max rel diff 3.12e-16"
+    },
+    {
+      "name": "C VaR/CVaR huawei_combined/Linear_Seasonal",
+      "ok": true,
+      "detail": "VaR 3.062873 vs 3.062873; CVaR 4.615715 vs 4.615715"
+    },
+    {
+      "name": "B sigma_t huawei_combined/TCN",
+      "ok": true,
+      "detail": "max rel diff 2.22e-16"
+    },
+    {
+      "name": "C VaR/CVaR huawei_combined/TCN",
+      "ok": true,
+      "detail": "VaR 3.409241 vs 3.409241; CVaR 5.460409 vs 5.460409"
+    },
+    {
+      "name": "D C1_static_gaussian azure/Reactive",
+      "ok": true,
+      "detail": "backtest 0.02404 vs simulator 0.02404"
+    },
+    {
+      "name": "D C1_static_gaussian azure/TCN",
+      "ok": true,
+      "detail": "backtest 0.02431 vs simulator 0.02431"
+    },
+    {
+      "name": "D C2_dynamic_gaussian azure/Reactive",
+      "ok": true,
+      "detail": "backtest 0.02564 vs simulator 0.02564"
+    },
+    {
+      "name": "D C2_dynamic_gaussian azure/TCN",
+      "ok": true,
+      "detail": "backtest 0.02911 vs simulator 0.02911"
+    },
+    {
+      "name": "D C3_static_evt azure/Reactive",
+      "ok": true,
+      "detail": "backtest 0.00187 vs simulator 0.00187"
+    },
+    {
+      "name": "D C3_static_evt azure/TCN",
+      "ok": true,
+      "detail": "backtest 0.00401 vs simulator 0.00401"
+    },
+    {
+      "name": "D C4_dynamic_evt azure/Reactive",
+      "ok": true,
+      "detail": "backtest 0.01122 vs simulator 0.01122"
+    },
+    {
+      "name": "D C4_dynamic_evt azure/TCN",
+      "ok": true,
+      "detail": "backtest 0.01149 vs simulator 0.01149"
+    },
+    {
+      "name": "D C4 huawei/Reactive",
+      "ok": true,
+      "detail": "backtest 0.00417 vs simulator 0.00417"
+    },
+    {
+      "name": "D C4 huawei/Forecast_Only",
+      "ok": true,
+      "detail": "backtest 0.00532 vs simulator 0.00521"
+    },
+    {
+      "name": "D C4 huawei/Seasonal_Naive",
+      "ok": true,
+      "detail": "backtest 0.00475 vs simulator 0.00475"
+    },
+    {
+      "name": "D C4 huawei/Linear_Seasonal",
+      "ok": true,
+      "detail": "backtest 0.00498 vs simulator 0.00475"
+    },
+    {
+      "name": "D C4 huawei/TCN",
+      "ok": true,
+      "detail": "backtest 0.00451 vs simulator 0.00417"
+    },
+    {
+      "name": "E row count",
+      "ok": true,
+      "detail": "900"
+    },
+    {
+      "name": "E no NaN in core columns",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "E rates in [0,1]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "E CI ordered",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "E K_ES > K_VaR",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

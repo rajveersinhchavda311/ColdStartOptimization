@@ -1,0 +1,286 @@
+{
+  "passed": 70,
+  "total": 70,
+  "gates": [
+    {
+      "name": "frozen==RiskAwareC azure/Reactive",
+      "ok": true
+    },
+    {
+      "name": "W30==frozen azure/Reactive",
+      "ok": true
+    },
+    {
+      "name": "frozen==RiskAwareC azure/Forecast_Only",
+      "ok": true
+    },
+    {
+      "name": "W30==frozen azure/Forecast_Only",
+      "ok": true
+    },
+    {
+      "name": "frozen==RiskAwareC azure/Seasonal_Naive",
+      "ok": true
+    },
+    {
+      "name": "W30==frozen azure/Seasonal_Naive",
+      "ok": true
+    },
+    {
+      "name": "frozen==RiskAwareC azure/Linear_Seasonal",
+      "ok": true
+    },
+    {
+      "name": "W30==frozen azure/Linear_Seasonal",
+      "ok": true
+    },
+    {
+      "name": "frozen==RiskAwareC azure/TCN",
+      "ok": true
+    },
+    {
+      "name": "W30==frozen azure/TCN",
+      "ok": true
+    },
+    {
+      "name": "frozen==RiskAwareC huawei_combined/Reactive",
+      "ok": true
+    },
+    {
+      "name": "W30==frozen huawei_combined/Reactive",
+      "ok": true
+    },
+    {
+      "name": "frozen==RiskAwareC huawei_combined/Forecast_Only",
+      "ok": true
+    },
+    {
+      "name": "W30==frozen huawei_combined/Forecast_Only",
+      "ok": true
+    },
+    {
+      "name": "frozen==RiskAwareC huawei_combined/Seasonal_Naive",
+      "ok": true
+    },
+    {
+      "name": "W30==frozen huawei_combined/Seasonal_Naive",
+      "ok": true
+    },
+    {
+      "name": "frozen==RiskAwareC huawei_combined/Linear_Seasonal",
+      "ok": true
+    },
+    {
+      "name": "W30==frozen huawei_combined/Linear_Seasonal",
+      "ok": true
+    },
+    {
+      "name": "frozen==RiskAwareC huawei_combined/TCN",
+      "ok": true
+    },
+    {
+      "name": "W30==frozen huawei_combined/TCN",
+      "ok": true
+    },
+    {
+      "name": "frozen==RiskAwareC huawei_R1/Reactive",
+      "ok": true
+    },
+    {
+      "name": "W30==frozen huawei_R1/Reactive",
+      "ok": true
+    },
+    {
+      "name": "frozen==RiskAwareC huawei_R1/Forecast_Only",
+      "ok": true
+    },
+    {
+      "name": "W30==frozen huawei_R1/Forecast_Only",
+      "ok": true
+    },
+    {
+      "name": "frozen==RiskAwareC huawei_R1/Seasonal_Naive",
+      "ok": true
+    },
+    {
+      "name": "W30==frozen huawei_R1/Seasonal_Naive",
+      "ok": true
+    },
+    {
+      "name": "frozen==RiskAwareC huawei_R1/Linear_Seasonal",
+      "ok": true
+    },
+    {
+      "name": "W30==frozen huawei_R1/Linear_Seasonal",
+      "ok": true
+    },
+    {
+      "name": "frozen==RiskAwareC huawei_R1/TCN",
+      "ok": true
+    },
+    {
+      "name": "W30==frozen huawei_R1/TCN",
+      "ok": true
+    },
+    {
+      "name": "frozen==RiskAwareC huawei_R2/Reactive",
+      "ok": true
+    },
+    {
+      "name": "W30==frozen huawei_R2/Reactive",
+      "ok": true
+    },
+    {
+      "name": "frozen==RiskAwareC huawei_R2/Forecast_Only",
+      "ok": true
+    },
+    {
+      "name": "W30==frozen huawei_R2/Forecast_Only",
+      "ok": true
+    },
+    {
+      "name": "frozen==RiskAwareC huawei_R2/Seasonal_Naive",
+      "ok": true
+    },
+    {
+      "name": "W30==frozen huawei_R2/Seasonal_Naive",
+      "ok": true
+    },
+    {
+      "name": "frozen==RiskAwareC huawei_R2/Linear_Seasonal",
+      "ok": true
+    },
+    {
+      "name": "W30==frozen huawei_R2/Linear_Seasonal",
+      "ok": true
+    },
+    {
+      "name": "frozen==RiskAwareC huawei_R2/TCN",
+      "ok": true
+    },
+    {
+      "name": "W30==frozen huawei_R2/TCN",
+      "ok": true
+    },
+    {
+      "name": "frozen==RiskAwareC huawei_R3/Reactive",
+      "ok": true
+    },
+    {
+      "name": "W30==frozen huawei_R3/Reactive",
+      "ok": true
+    },
+    {
+      "name": "frozen==RiskAwareC huawei_R3/Forecast_Only",
+      "ok": true
+    },
+    {
+      "name": "W30==frozen huawei_R3/Forecast_Only",
+      "ok": true
+    },
+    {
+      "name": "frozen==RiskAwareC huawei_R3/Seasonal_Naive",
+      "ok": true
+    },
+    {
+      "name": "W30==frozen huawei_R3/Seasonal_Naive",
+      "ok": true
+    },
+    {
+      "name": "frozen==RiskAwareC huawei_R3/Linear_Seasonal",
+      "ok": true
+    },
+    {
+      "name": "W30==frozen huawei_R3/Linear_Seasonal",
+      "ok": true
+    },
+    {
+      "name": "frozen==RiskAwareC huawei_R3/TCN",
+      "ok": true
+    },
+    {
+      "name": "W30==frozen huawei_R3/TCN",
+      "ok": true
+    },
+    {
+      "name": "frozen==RiskAwareC huawei_R4/Reactive",
+      "ok": true
+    },
+    {
+      "name": "W30==frozen huawei_R4/Reactive",
+      "ok": true
+    },
+    {
+      "name": "frozen==RiskAwareC huawei_R4/Forecast_Only",
+      "ok": true
+    },
+    {
+      "name": "W30==frozen huawei_R4/Forecast_Only",
+      "ok": true
+    },
+    {
+      "name": "frozen==RiskAwareC huawei_R4/Seasonal_Naive",
+      "ok": true
+    },
+    {
+      "name": "W30==frozen huawei_R4/Seasonal_Naive",
+      "ok": true
+    },
+    {
+      "name": "frozen==RiskAwareC huawei_R4/Linear_Seasonal",
+      "ok": true
+    },
+    {
+      "name": "W30==frozen huawei_R4/Linear_Seasonal",
+      "ok": true
+    },
+    {
+      "name": "frozen==RiskAwareC huawei_R4/TCN",
+      "ok": true
+    },
+    {
+      "name": "W30==frozen huawei_R4/TCN",
+      "ok": true
+    },
+    {
+      "name": "frozen==RiskAwareC huawei_R5/Reactive",
+      "ok": true
+    },
+    {
+      "name": "W30==frozen huawei_R5/Reactive",
+      "ok": true
+    },
+    {
+      "name": "frozen==RiskAwareC huawei_R5/Forecast_Only",
+      "ok": true
+    },
+    {
+      "name": "W30==frozen huawei_R5/Forecast_Only",
+      "ok": true
+    },
+    {
+      "name": "frozen==RiskAwareC huawei_R5/Seasonal_Naive",
+      "ok": true
+    },
+    {
+      "name": "W30==frozen huawei_R5/Seasonal_Naive",
+      "ok": true
+    },
+    {
+      "name": "frozen==RiskAwareC huawei_R5/Linear_Seasonal",
+      "ok": true
+    },
+    {
+      "name": "W30==frozen huawei_R5/Linear_Seasonal",
+      "ok": true
+    },
+    {
+      "name": "frozen==RiskAwareC huawei_R5/TCN",
+      "ok": true
+    },
+    {
+      "name": "W30==frozen huawei_R5/TCN",
+      "ok": true
+    }
+  ]
+}

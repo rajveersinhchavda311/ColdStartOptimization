@@ -1,0 +1,186 @@
+{
+  "passed": 36,
+  "total": 36,
+  "gates": [
+    {
+      "name": "G1 azure/Reactive",
+      "ok": true,
+      "detail": "cost 446556913 vs 446556913"
+    },
+    {
+      "name": "G3 azure/Reactive",
+      "ok": true,
+      "detail": "5.569902 vs 5.569902"
+    },
+    {
+      "name": "G1 azure/Forecast_Only",
+      "ok": true,
+      "detail": "cost 489028151 vs 489028151"
+    },
+    {
+      "name": "G3 azure/Forecast_Only",
+      "ok": true,
+      "detail": "6.444614 vs 6.444614"
+    },
+    {
+      "name": "G1 azure/Seasonal_Naive",
+      "ok": true,
+      "detail": "cost 410938105 vs 410938105"
+    },
+    {
+      "name": "G3 azure/Seasonal_Naive",
+      "ok": true,
+      "detail": "6.857324 vs 6.857324"
+    },
+    {
+      "name": "G1 azure/Linear_Seasonal",
+      "ok": true,
+      "detail": "cost 365575619 vs 365575619"
+    },
+    {
+      "name": "G3 azure/Linear_Seasonal",
+      "ok": true,
+      "detail": "5.421814 vs 5.421814"
+    },
+    {
+      "name": "G1 azure/TCN",
+      "ok": true,
+      "detail": "cost 342367156 vs 342367156"
+    },
+    {
+      "name": "G3 azure/TCN",
+      "ok": true,
+      "detail": "6.208416 vs 6.208416"
+    },
+    {
+      "name": "G1 huawei_combined/Reactive",
+      "ok": true,
+      "detail": "cost 5813944 vs 5813944"
+    },
+    {
+      "name": "G3 huawei_combined/Reactive",
+      "ok": true,
+      "detail": "4.012196 vs 4.012196"
+    },
+    {
+      "name": "G1 huawei_combined/Forecast_Only",
+      "ok": true,
+      "detail": "cost 5451142 vs 5451142"
+    },
+    {
+      "name": "G3 huawei_combined/Forecast_Only",
+      "ok": true,
+      "detail": "5.311086 vs 5.311086"
+    },
+    {
+      "name": "G1 huawei_combined/Seasonal_Naive",
+      "ok": true,
+      "detail": "cost 3395510 vs 3395510"
+    },
+    {
+      "name": "G3 huawei_combined/Seasonal_Naive",
+      "ok": true,
+      "detail": "5.040072 vs 5.040072"
+    },
+    {
+      "name": "G1 huawei_combined/Linear_Seasonal",
+      "ok": true,
+      "detail": "cost 3338403 vs 3338403"
+    },
+    {
+      "name": "G3 huawei_combined/Linear_Seasonal",
+      "ok": true,
+      "detail": "5.113618 vs 5.113618"
+    },
+    {
+      "name": "G1 huawei_combined/TCN",
+      "ok": true,
+      "detail": "cost 3471659 vs 3471659"
+    },
+    {
+      "name": "G3 huawei_combined/TCN",
+      "ok": true,
+      "detail": "6.007348 vs 6.007348"
+    },
+    {
+      "name": "G2 C0_no_buffer/Reactive",
+      "ok": true,
+      "detail": "cost 407765210 vs 407765210"
+    },
+    {
+      "name": "G2 C1_static_gaussian/Reactive",
+      "ok": true,
+      "detail": "cost 323940760 vs 323940760"
+    },
+    {
+      "name": "G2 C2_dynamic_gaussian/Reactive",
+      "ok": true,
+      "detail": "cost 314772764 vs 314772764"
+    },
+    {
+      "name": "G2 C3_static_evt/Reactive",
+      "ok": true,
+      "detail": "cost 472617158 vs 472617158"
+    },
+    {
+      "name": "G2 C0_no_buffer/TCN",
+      "ok": true,
+      "detail": "cost 371364913 vs 371364913"
+    },
+    {
+      "name": "G2 C1_static_gaussian/TCN",
+      "ok": true,
+      "detail": "cost 239130863 vs 239130863"
+    },
+    {
+      "name": "G2 C2_dynamic_gaussian/TCN",
+      "ok": true,
+      "detail": "cost 235816829 vs 235816829"
+    },
+    {
+      "name": "G2 C3_static_evt/TCN",
+      "ok": true,
+      "detail": "cost 358280510 vs 358280510"
+    },
+    {
+      "name": "G4 azure/Reactive",
+      "ok": true,
+      "detail": "max abs diff 0.00e+00"
+    },
+    {
+      "name": "G4 azure/Forecast_Only",
+      "ok": true,
+      "detail": "max abs diff 0.00e+00"
+    },
+    {
+      "name": "G4 azure/Seasonal_Naive",
+      "ok": true,
+      "detail": "max abs diff 0.00e+00"
+    },
+    {
+      "name": "G4 azure/Linear_Seasonal",
+      "ok": true,
+      "detail": "max abs diff 0.00e+00"
+    },
+    {
+      "name": "G4 huawei_combined/Reactive",
+      "ok": true,
+      "detail": "max abs diff 0.00e+00"
+    },
+    {
+      "name": "G4 huawei_combined/Forecast_Only",
+      "ok": true,
+      "detail": "max abs diff 0.00e+00"
+    },
+    {
+      "name": "G4 huawei_combined/Seasonal_Naive",
+      "ok": true,
+      "detail": "max abs diff 0.00e+00"
+    },
+    {
+      "name": "G4 huawei_combined/Linear_Seasonal",
+      "ok": true,
+      "detail": "max abs diff 0.00e+00"
+    }
+  ]
+}

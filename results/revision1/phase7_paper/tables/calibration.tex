@@ -1,0 +1,30 @@
+\begin{table*}[!htbp]
+\caption{OUT-OF-SAMPLE CALIBRATION BACKTEST, TCN, $\alpha=0.99$ (NOMINAL VaR EXCEEDANCE 1\%). $z_t=\varepsilon_t/\sigma_t$ ON THE TEST SET; 95\% CI FROM A MOVING-BLOCK BOOTSTRAP (BLOCK 60). ES RATIO $=$ REALIZED MEAN OF $z$ BEYOND $\mathrm{VaR}$ / PREDICTED $K_{\mathrm{ES}}$ ($>1$: SEVERITY UNDER-PREDICTED).}
+\label{tab:calibration}
+\centering
+\renewcommand{\arraystretch}{1.15}
+\small
+\begin{tabular}{|l|l|c|c|c|c|c|c|}
+\hline
+\textbf{Dataset} & \textbf{Method} & $K_{\mathrm{VaR}}$ & $K_{\mathrm{ES}}$ & \textbf{VaR exceedance [95\% CI]} & \textbf{Kupiec $p$} & \textbf{ES ratio} & \textbf{McNeil--Frey $p$} \\
+\hline
+Azure & Gaussian & 2.33 & 2.67 & 3.69\% [3.29, 4.17] & $<$0.001 & 1.44 & $<$0.001 \\
+\hline
+Azure & EVT, original fit$^\dagger$ & 3.30 & 4.29 & 2.08\% [1.84, 2.38] & $<$0.001 & 1.09 & $<$0.001 \\
+\hline
+Azure & Empirical (historical simulation) & 4.37 & 5.71 & 1.07\% [0.85, 1.31] & 0.678 & 0.97 & 0.857 \\
+\hline
+Azure & \textbf{EVT, fixed fit} & 4.05 & 6.21 & 1.34\% [1.12, 1.58] & 0.050 & 0.85 & 1.000 \\
+\hline
+Huawei Combined & Gaussian & 2.33 & 2.67 & 3.16\% [2.78, 3.56] & $<$0.001 & 1.61 & $<$0.001 \\
+\hline
+Huawei Combined & EVT, original fit$^\dagger$ & 3.41 & 5.46 & 1.24\% [1.02, 1.49] & 0.032 & 1.21 & 0.018 \\
+\hline
+Huawei Combined & Empirical (historical simulation) & 3.80 & 6.12 & 0.95\% [0.75, 1.19] & 0.631 & 1.23 & 0.023 \\
+\hline
+Huawei Combined & \textbf{EVT, fixed fit} & 3.90 & 6.01 & 0.91\% [0.73, 1.15] & 0.417 & 1.28 & 0.009 \\
+\hline
+\end{tabular}
+\par\smallskip
+\parbox{\linewidth}{\footnotesize $^\dagger$GPD fitted on $\varepsilon/\sigma_{\mathrm{train}}$ and applied with rolling $\sigma_t$ (submitted version).}
+\end{table*}

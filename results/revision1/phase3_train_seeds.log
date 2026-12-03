@@ -1,0 +1,23 @@
+azure seed 42 GATE: rel diff 0.00e+00 -> PASS
+azure seed 42: done in 208s
+azure seed 1: done in 133s
+azure seed 2: done in 185s
+azure seed 3: done in 214s
+azure seed 4: done in 213s
+azure seed 5: done in 128s
+azure seed 6: done in 175s
+azure seed 7: done in 185s
+azure seed 8: done in 119s
+azure seed 9: done in 139s
+huawei_combined seed 42 GATE: rel diff 0.00e+00 -> PASS
+huawei_combined seed 42: done in 181s
+huawei_combined seed 1: done in 148s
+huawei_combined seed 2: done in 120s
+huawei_combined seed 3: done in 126s
+huawei_combined seed 4: done in 167s
+huawei_combined seed 5: done in 116s
+huawei_combined seed 6: done in 115s
+huawei_combined seed 7: done in 156s
+huawei_combined seed 8: done in 124s
+huawei_combined seed 9: done in 206s
+SUMMARY: ALL OK

@@ -1,0 +1,36 @@
+{
+  "passed": 6,
+  "total": 6,
+  "gates": [
+    {
+      "name": "retrained TCN == cached azure",
+      "ok": true,
+      "detail": "rel 0.00e+00"
+    },
+    {
+      "name": "param count == 22210 azure",
+      "ok": true,
+      "detail": "22210"
+    },
+    {
+      "name": "online controller == simulator provisioning azure",
+      "ok": true,
+      "detail": "mismatches 0/3744"
+    },
+    {
+      "name": "retrained TCN == cached huawei_combined",
+      "ok": true,
+      "detail": "rel 0.00e+00"
+    },
+    {
+      "name": "param count == 22210 huawei_combined",
+      "ok": true,
+      "detail": "22210"
+    },
+    {
+      "name": "online controller == simulator provisioning huawei_combined",
+      "ok": true,
+      "detail": "mismatches 0/8640"
+    }
+  ]
+}

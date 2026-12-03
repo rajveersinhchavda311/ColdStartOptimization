@@ -11,7 +11,7 @@ This gives a platform-wide workload intensity per minute, which serves
 as the concurrency proxy.
 
 Output:
-    dataset/processed/azure/full_series.csv
+    data/processed/azure/full_series.csv
     Columns: timestamp, concurrency
 """
 
@@ -22,9 +22,10 @@ import numpy as np
 # ---------------------------------------------------------------------------
 # Configuration
 # ---------------------------------------------------------------------------
-BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-RAW_DIR = os.path.join(BASE_DIR, "dataset", "raw", "azure")
-OUT_DIR = os.path.join(BASE_DIR, "dataset", "processed", "azure")
+# Paths are resolved from the repository root (this file lives in preprocessing/).
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+RAW_DIR = os.path.join(BASE_DIR, "data", "raw", "azure")
+OUT_DIR = os.path.join(BASE_DIR, "data", "processed", "azure")
 BASE_DATE = pd.Timestamp("2019-01-01 00:00:00")
 NUM_DAYS = 14
 MINUTES_PER_DAY = 1440

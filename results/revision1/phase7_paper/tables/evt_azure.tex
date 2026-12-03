@@ -1,0 +1,22 @@
+\begin{table*}[!htbp]
+\caption{EVT PARAMETERS OF THE FIXED CALIBRATION (AZURE; GPD FITTED ON $z_i=\varepsilon_i/\sigma_i^{(W)}$, $n=11{,}202$ STANDARDIZED TRAINING RESIDUALS, POT THRESHOLD $u=P_{90}(z)$, $\alpha=0.99$). RATIO $=\mathrm{CVaR}_z/K_{\mathrm{Gaussian}}(0.99)$ WITH $K_{\mathrm{Gaussian}}(0.99)=2.6652$.}
+\label{tab:evt_azure}
+\centering
+\renewcommand{\arraystretch}{1.15}
+\small
+\begin{tabular}{|l|c|c|c|c|c|c|c|}
+\hline
+\textbf{Model} & $u$ & $N_u$ & $\xi$ & $\beta$ & $\mathrm{VaR}_{0.99}$ & $\mathrm{CVaR}_z$ & \textbf{Ratio} \\
+\hline
+RiskAware(Reactive) & 1.1354 & 1{,}121 & 0.1484 & 1.0083 & 3.9038 & 5.5699 & 2.09$\times$ \\
+\hline
+RiskAware(Forecast Only) & 1.4265 & 1{,}121 & 0.0886 & 1.2864 & 4.7136 & 6.4446 & 2.42$\times$ \\
+\hline
+RiskAware(Seasonal Naive) & 2.4911 & 1{,}121 & $-0.0477$ & 1.4380 & 5.6277 & 6.8573 & 2.57$\times$ \\
+\hline
+RiskAware(Linear Seasonal) & 1.2627 & 1{,}121 & 0.1379 & 0.9663 & 3.8822 & 5.4218 & 2.03$\times$ \\
+\hline
+RiskAware(TCN) & 1.2528 & 1{,}121 & 0.2546 & 0.8938 & 4.0528 & 6.2084 & 2.33$\times$ \\
+\hline
+\end{tabular}
+\end{table*}
