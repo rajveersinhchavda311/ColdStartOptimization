@@ -63,8 +63,11 @@ if m and int(m.group(1)) < len(bibs):
 
 gp = re.search(r"\\graphicspath\{(.*)\}", body)
 search = [path.parent] + ([path.parent / d for d in re.findall(r"\{([^{}]+)\}", gp.group(1))] if gp else [])
+# Upload layout: graphs/revision1/ is uploaded next to the .tex and renamed to Figures/.
+FIG_ROOT = Path(__file__).resolve().parents[2] / "graphs" / "revision1"
 for img in re.findall(r"\\includegraphics(?:\[[^\]]*\])?\{([^}]+)\}", doc):
-    if not any((d / img).exists() for d in search):
+    mapped = FIG_ROOT / img[len("Figures/"):] if img.startswith("Figures/") else None
+    if not (any((d / img).exists() for d in search) or (mapped is not None and mapped.exists())):
         problems.append(f"missing image: {img}")
 
 placeholders = [i for i, l in enumerate(lines, 1) if "PLACEHOLDER" in l]

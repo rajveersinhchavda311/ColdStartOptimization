@@ -349,9 +349,10 @@ write("tab:static_baselines",
 rows = []
 COLS = [("EVT_C4", "EVT-CVaR"), ("SCP_norm", r"SCP $\sigma$-norm."), ("SCP_abs", "SCP abs."), ("ACI_norm", "ACI"),
         ("CQR(QTCN0.99)", "CQR"), ("frontier_static", r"Static-$\sigma$ frontier"), ("frontier_dynamic", r"Dyn.-$\sigma$ frontier")]
-for ds, tg in [("azure", ["extreme_sla>=0.99", "extreme_sla>=0.995", "request_sla>=0.9995", "request_sla>=0.9999"]),
+for ds, tg in [("azure", ["extreme_sla>=0.99", "extreme_sla>=0.995", "extreme_sla>=0.999", "request_sla>=0.999",
+                           "request_sla>=0.9995", "request_sla>=0.9999"]),
                ("huawei_combined", ["extreme_sla>=0.9", "extreme_sla>=0.93", "extreme_sla>=0.95", "request_sla>=0.99",
-                                    "request_sla>=0.995"])]:
+                                    "request_sla>=0.995", "request_sla>=0.997"])]:
     for t in tg:
         g = CM[(CM.dataset == ds) & (CM.model == "TCN") & (CM.target == t)].iloc[0]
         vals = [g[k] for k, _ in COLS]

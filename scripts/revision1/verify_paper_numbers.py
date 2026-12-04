@@ -392,7 +392,53 @@ ok(mx < 4000, f"decision p99 < 4 ms ({mx:.0f} us)")
 TR = pd.read_csv(R / "phase6_benchmark/training.csv")
 chk(f"{TR.seconds.min() / 60:.1f}--{TR.seconds.max() / 60:.1f}~min", "training time range")
 
+# ------------------------------------------------------------------ revision audit additions (2026-12-04)
+# (a) original-fit mismatch visible on TRAINING residuals alone (Azure TCN), vs the consistent fit
+sys.path.insert(0, str(ROOT / "scripts" / "revision1"))
+import rev1_core as rc  # noqa: E402
+from models.risk_aware_consistent import causal_rolling_sigma  # noqa: E402
+s_tcn = rc.load_series(az, "TCN")
+z_tr = s_tcn["eps_tr"][rc.W:] / causal_rolling_sigma(s_tcn["eps_tr"], rc.W)[rc.W:]
+r_orig = np.mean(z_tr > rc.evt_K(s_tcn["evt_static"], 0.99)[0])
+r_fix = np.mean(z_tr > rc.evt_K(rc.fit_consistent(s_tcn["eps_tr"])[0], 0.99)[0])
+chk(f"exceeded {pct(r_orig, 2)}\\% of the time, against {pct(r_fix, 2)}\\% for the consistent fit", "train-only mismatch")
+
+# (b) R1.6: on Huawei Combined the wrapped TCN is weakest on SLA and dominated by wrapped Linear Seasonal
+hw_w = {m: H.loc[(hw, m, "RiskAwareC")] for m in MODELS}
+ok(min(hw_w, key=lambda m: hw_w[m].request_sla) == "TCN", "TCN lowest Huawei request SLA")
+ok(min(hw_w, key=lambda m: hw_w[m].extreme_sla) == "TCN", "TCN lowest Huawei extreme SLA")
+ok(max(hw_w, key=lambda m: hw_w[m].cold_units) == "TCN", "TCN most Huawei cold starts")
+ls_, tc_ = hw_w["Linear_Seasonal"], hw_w["TCN"]
+ok(ls_.total_cost < tc_.total_cost and ls_.request_sla > tc_.request_sla and ls_.extreme_sla > tc_.extreme_sla
+   and ls_.cold_units < tc_.cold_units, "wrapped LS dominates wrapped TCN on Huawei")
+chk(f"the most cold starts ({c(tc_.cold_units)})", "Huawei TCN cold starts")
+chk(f"({ls_.total_cost / 1e6:.2f}M vs.\\ {tc_.total_cost / 1e6:.2f}M; request SLA {ls_.request_sla:.5f} vs.\\ "
+    f"{tc_.request_sla:.5f}; extreme SLA {ls_.extreme_sla:.4f} vs.\\ {tc_.extreme_sla:.4f})", "LS vs TCN Huawei")
+
+# (c) Azure comparators: static-sigma frontier cheapest exactly at request targets 0.999 and 0.9999
+cols = ["EVT_C4", "SCP_norm", "SCP_abs", "ACI_norm", cqr, "frontier_static", "frontier_dynamic"]
+win = {r.target: r[cols].astype(float).idxmin() for _, r in ma.iterrows()}
+ok({t for t, w_ in win.items() if w_ == "frontier_static"} == {"request_sla>=0.999", "request_sla>=0.9999"},
+   f"static-sigma cheapest at Azure req 0.999/0.9999 ({win})")
+ok(len(ma) == 6, "all six Azure targets shown")
+chk(f"{pct(sav.min(), 0)}--{pct(sav.max(), 0)}\\% lower cost across the six targets", "CQR range over six targets")
+# conclusion: Huawei EVT vs CQR at matched extreme SLA
+chk(f"{pct((1 - mh.EVT_C4 / mh[cqr]).min(), 0)}--{pct((1 - mh.EVT_C4 / mh[cqr]).max(), 0)}\\% cheaper than the "
+    "conformalized quantile model at matched extreme SLA", "conclusion Huawei vs CQR")
+
+# (d) every figure loads from Figures/ (= graphs/revision1/ uploaded and renamed) and exists there
+imgs = [m_.group(1) for line in TEX.splitlines() if not line.lstrip().startswith("%")
+        for m_ in re.finditer(r"\\includegraphics(?:\[[^\]]*\])?\{([^}]+)\}", line)]
+ok(len(imgs) == 12, f"12 figures ({len(imgs)})")
+ok(all(p.startswith("Figures/") and (ROOT / "graphs/revision1" / p[len("Figures/"):]).exists() for p in imgs),
+   "all figures under Figures/ and present in graphs/revision1/")
+
 # ------------------------------------------------------------------ stale strings
+for s in ["PHASE 1 BASELINE", "normalized using the standard deviation of the training set",
+          "training standard deviation are subsequently frozen", "architecture_diagram_final", "lag window $K=10$",
+          "pp. 259--26,", "\nef{", "cold-start penalty) equals", "graphicspath{{../graphs",
+          "most of the EVT applications are associated", "In Section II, we describe"]:
+    absent(s, "stale (audit)")
 for s in ["PLACEHOLDER-PHASE1", "PLACEHOLDER-PHASE2", "PLACEHOLDER-GATE-A", "Phase~1", "Phase 1:", "Phase 2:",
           "Phase 3:", "Phase 4:", "Phase 5:", "Section~VII", "exceedance rate 0.21", "pending multi-seed",
           "tab:bootstrap_ci", "sensitivity_curves", "interaction_plots", "tail_heaviness", "evt_multiplier",

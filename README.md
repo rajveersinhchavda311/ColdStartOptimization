@@ -93,6 +93,8 @@ These files are kept unchanged for traceability. The revision reads their cached
 
 ## Data and licences
 
+The code is released under the MIT License; see [`LICENSE`](LICENSE). The MIT License covers the code only. The data keeps its own licence, described below.
+
 Both traces are public and licensed CC BY 4.0:
 - the Azure Functions 2019 trace (Shahrad et al., USENIX ATC 2020);
 - the Huawei Cloud 2025 trace (Joosen et al., EuroSys 2025).
