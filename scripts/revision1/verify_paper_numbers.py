@@ -422,9 +422,37 @@ ok({t for t, w_ in win.items() if w_ == "frontier_static"} == {"request_sla>=0.9
    f"static-sigma cheapest at Azure req 0.999/0.9999 ({win})")
 ok(len(ma) == 6, "all six Azure targets shown")
 chk(f"{pct(sav.min(), 0)}--{pct(sav.max(), 0)}\\% lower cost across the six targets", "CQR range over six targets")
-# conclusion: Huawei EVT vs CQR at matched extreme SLA
-chk(f"{pct((1 - mh.EVT_C4 / mh[cqr]).min(), 0)}--{pct((1 - mh.EVT_C4 / mh[cqr]).max(), 0)}\\% cheaper than the "
-    "conformalized quantile model at matched extreme SLA", "conclusion Huawei vs CQR")
+# abstract: Huawei EVT vs CQR at matched extreme SLA; conclusion: same range
+evt_cqr = f"{pct((1 - mh.EVT_C4 / mh[cqr]).min(), 0)}--{pct((1 - mh.EVT_C4 / mh[cqr]).max(), 0)}\\%"
+chk(f"the EVT buffer is {evt_cqr} cheaper than the conformalized quantile model at matched extreme-event SLA",
+    "abstract Huawei vs CQR")
+chk(f"(EVT by {evt_cqr})", "conclusion Huawei vs CQR")
+
+# (e) second external review (2026-12-04): EVT vs simpler methods
+# absolute split conformal cheaper than EVT at all six Azure targets
+s_abs = 1 - ma.SCP_abs / ma.EVT_C4
+ok((s_abs > 0).all() and len(s_abs) == 6, f"SCP-abs cheaper than EVT at all six Azure targets ({s_abs.round(3).tolist()})")
+abs_rng = f"{pct(s_abs.min(), 0)}--{pct(s_abs.max(), 0)}\\%"
+chk(f"is {abs_rng} cheaper than EVT--CVaR at all six Azure targets", "comparators SCP-abs range")
+chk(f"plain split conformal prediction at {abs_rng} lower cost", "abstract/limitation SCP-abs range")
+chk(f"plain split conformal prediction is {abs_rng} and a conformalized quantile model", "discussion SCP-abs range")
+chk(f"plain split conformal prediction {abs_rng} cheaper at the same SLA", "conclusion SCP-abs range")
+# sigma-normalized split conformal within 4% of EVT at the Huawei extreme-SLA targets, and cheaper than CQR there
+dev = (mh.EVT_C4 / mh.SCP_norm - 1).abs()
+ok(dev.max() <= 0.04 and len(mh) == 3, f"Huawei extreme: EVT vs SCP-norm within 4% ({dev.round(3).tolist()})")
+ok((mh.SCP_norm < mh[cqr]).all() and (mh.EVT_C4 < mh[cqr]).all(), "Huawei extreme: SCP-norm and EVT both cheaper than CQR")
+chk("are within 4\\% of each other", "within-4% text")
+chk("is within 4\\% of EVT--CVaR at the extreme-SLA targets", "discussion within-4%")
+# at Huawei request SLA >= 0.99, CQR and SCP-norm are cheaper than EVT
+r99 = mmt[(mmt.dataset == hw) & (mmt.target == "request_sla>=0.99")].iloc[0]
+ok(r99[cqr] < r99.EVT_C4 and r99.SCP_norm < r99.EVT_C4, "Huawei req 0.99: CQR and SCP-norm cheaper than EVT")
+chk("at request SLA $\\geq0.99$ both CQR and $\\sigma$-normalized split conformal are cheaper than EVT--CVaR",
+    "Huawei req 0.99 text")
+# calibration claims at alpha=0.999 and severity rejections at 0.99, read from the table rows in the manuscript
+chk("0.999 & 20.97 & 8/8 & 8/8 & 1.02 & 3/8 & 1/8 & 0.46 & 5/8 & 3/8", "calibration row 0.999")
+chk("0.99 & 3.72 & 8/8 & 8/8 & 1.08 & 0/8 & 4/8 & 1.19 & 4/8 & 2/8", "calibration row 0.99")
+chk("(median ratio 0.46, 5/8 series rejected) while the empirical quantile stays near nominal (1.02)", "0.999 text")
+chk("at $\\alpha=0.99$ (2/8 vs.\\ 4/8)", "ES rejections text")
 
 # (d) every figure loads from Figures/ (= graphs/revision1/ uploaded and renamed) and exists there
 imgs = [m_.group(1) for line in TEX.splitlines() if not line.lstrip().startswith("%")
@@ -437,7 +465,14 @@ ok(all(p.startswith("Figures/") and (ROOT / "graphs/revision1" / p[len("Figures/
 for s in ["PHASE 1 BASELINE", "normalized using the standard deviation of the training set",
           "training standard deviation are subsequently frozen", "architecture_diagram_final", "lag window $K=10$",
           "pp. 259--26,", "\nef{", "cold-start penalty) equals", "graphicspath{{../graphs",
-          "most of the EVT applications are associated", "In Section II, we describe"]:
+          "most of the EVT applications are associated", "In Section II, we describe",
+          # second external review
+          "designed to target an upper-tail exceedance probability", "to target an upper-tail exceedance probability",
+          "a smooth extrapolation beyond the observed sample", "extrapolates beyond the observed sample where",
+          "the volatility-scaled EVT buffer is 8--28", "zero touch approach to the prediction orchestration",
+          "Justification of Baseline Parameters", "Six models span the complexity spectrum:",
+          "The network has 22{,}210 trainable parameters", "Preliminaries and System Model", "Study Background",
+          "Section~V-A", "Section~IV,", "Highlights in Science", "IJERT", "Seminar Cloud Computing"]:
     absent(s, "stale (audit)")
 for s in ["PLACEHOLDER-PHASE1", "PLACEHOLDER-PHASE2", "PLACEHOLDER-GATE-A", "Phase~1", "Phase 1:", "Phase 2:",
           "Phase 3:", "Phase 4:", "Phase 5:", "Section~VII", "exceedance rate 0.21", "pending multi-seed",
