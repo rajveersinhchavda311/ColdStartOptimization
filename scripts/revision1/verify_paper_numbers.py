@@ -56,10 +56,12 @@ def rng(lo, hi, d=1, scale=100):
 
 
 # ------------------------------------------------------------------ generated tables are included verbatim
+# (wide tables are wrapped in \resizebox{\linewidth}{!}{% ... %} in the manuscript; layout only, so strip it here)
+TEX_TABLES = TEX.replace("\\resizebox{\\linewidth}{!}{%\n", "").replace("\\end{tabular}%\n}", "\\end{tabular}")
 for t in sorted((R / "phase7_paper/tables").glob("*.tex")):
     body = t.read_text(encoding="utf-8").rstrip("\n")
     N[0] += 1
-    if body not in TEX:
+    if body not in TEX_TABLES:
         FAIL.append(f"table {t.name} not included verbatim")
 
 # ------------------------------------------------------------------ headline (Azure + Huawei, fixed fit)
